@@ -1,6 +1,6 @@
 # Tabla de Contenidos
 
-## [Sección 1. Generalidades del Proyecto](#Generalidades-del-proyecto)
+## [Sección 1. Generalidades del Proyecto](#Generalidades del proyecto)
 
 ## [Sección 2. Determinación de Necesidades](#Determinación-de-necesidades)
 
