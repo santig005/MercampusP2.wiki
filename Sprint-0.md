@@ -124,7 +124,6 @@ Encargados de la supervisión y optimización del sistema de IA.
 4. **Modelo de Clasificación**: [Definición](https://www.pypro.mx/app/curso/machine-learning-con-python/modelos-de-clasificacion)
 5. **Procesamiento de Lenguaje Natural (NLP)**: [Definición](https://aws.amazon.com/es/what-is/nlp/)
 
-```markdown
 # Sección 2. Determinación de necesidades
 
 ## 2.1 Reuniones del equipo de desarrollo
@@ -152,6 +151,5 @@ Como equipo desarrollador de Mercampus, realizamos reuniones casi a diario para 
   - Permite a estudiantes y profesores acceder a productos y servicios universitarios.
   - A través de su plataforma web y móvil, los usuarios pueden solicitar comida, papelería, favores, tutorías y acceder a la bolsa de empleo.
   - **Referencia:** [EnLaU - App colombiana de emprendimiento en la vida universitaria](https://www.universidad.edu.co/enlau-app-colombiana-de-emprendimiento-en-torno-de-la-vida-universitaria/)
-```
 
 
