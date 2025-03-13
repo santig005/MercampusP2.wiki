@@ -11,6 +11,7 @@ se adjunta el documento
 ![image](https://github.com/user-attachments/assets/ae31bed6-b289-49f4-b5e7-98efdc21f4de)
 ![image](https://github.com/user-attachments/assets/9039697d-1034-4bc1-9d3b-2672652bd394)
 ## Repositorios creados
-link del repo
+https://github.com/santig005/Mercampus
+si necesita acceso al repositorio, favor pedirlo al Scrum Master
 ## Interfaces de la aplicación a construir
 En el documento Definición del producto
