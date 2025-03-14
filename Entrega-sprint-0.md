@@ -1,9 +1,9 @@
 ## Definición del producto
-se adjunta archivo
+Se adjunta archivo
 [EntregaDefinicionProducto.pdf](https://github.com/user-attachments/files/19237990/EntregaDefinicionProducto.pdf)
 
 ## Documento base de arquitectura
-se adjunta el documento
+Se adjunta el documento
 [Documento Base de Arquitectura.pdf](https://github.com/user-attachments/files/19195709/Documento.Base.de.Arquitectura.pdf)
 
 ## Evidencia de las ceremonias
@@ -12,7 +12,7 @@ se adjunta el documento
 ![image](https://github.com/user-attachments/assets/9039697d-1034-4bc1-9d3b-2672652bd394)
 ## Repositorios creados
 https://github.com/santig005/Mercampus
-si necesita acceso al repositorio, favor pedirlo al Scrum Master
+Si necesita acceso al repositorio, favor pedirlo al Scrum Master
 ## Interfaces de la aplicación a construir
 ![image](https://github.com/user-attachments/assets/19edddea-de79-47bb-a9c3-c8bbdc17b6f0)
 ![image](https://github.com/user-attachments/assets/4b9b0ce2-435e-4cbc-84e9-c9957aa05d0e)
