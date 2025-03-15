@@ -27,7 +27,9 @@
 # P2-Insumo de prueba de Usabilidad: Interfaz de Usuario
 ## Prototipo Funcional
 
-Para probar el “prototipo” debe estar logueado y registrado como vendedor y ahi si cuando suba un producto entonces saldrá la alerta.
+Mercampus es una plataforma completamente funcional y desplegada en producción, con una interfaz de usuario operativa que permite a los estudiantes publicar y buscar productos de manera intuitiva. La aplicación ya implementa los flujos principales, como registro, publicación, búsqueda y contacto con vendedores, asegurando una experiencia de usuario fluida. Dado que la solución está en un estado avanzado de desarrollo y disponible para pruebas reales, no es necesario un prototipo semifuncional, ya que la versión actual cumple con los requisitos para evidenciar la interacción y usabilidad esperada.
+
+Para probar la funcionalidad debe estar logueado y registrado como vendedor y ahi si cuando suba un producto entonces saldrá la alerta. De igual manera se adjuntan algunos archivos de referencia como lo son los flujos que debe seguir el usuario para obtener esa alerta de publicación rechazada.
 
 [**Link a página desplegada**](https://mercampus.com)
 
