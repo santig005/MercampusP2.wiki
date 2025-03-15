@@ -101,9 +101,9 @@ Para mantener un flujo de trabajo ordenado, seguimos la siguiente estrategia de 
 
 ### **5. Justificación**
 Este flujo asegura que:
-✅ El código en `main` siempre esté estable.  
-✅ Los desarrolladores trabajen en paralelo sin conflictos.  
-✅ Se eviten errores en producción mediante revisiones y pruebas automáticas.  
+- El código en `main` siempre esté estable.  
+- Los desarrolladores trabajen en paralelo sin conflictos.  
+- Se eviten errores en producción mediante revisiones y pruebas automáticas.  
 
 
 
