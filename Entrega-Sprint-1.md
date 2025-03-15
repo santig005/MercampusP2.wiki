@@ -24,6 +24,86 @@
 | **Riesgos y contigencia** | <strong>Análisis de Riesgos:</strong> <ul> <li>Falta de adopción por parte de los usuarios.</li> <li>Competencia con redes sociales y otras plataformas.</li> <li>Problemas técnicos y de seguridad en la IA.</li> <li>Falsos positivos o negativos en la detección de contenido.</li> </ul> |  
 |  | <strong>Estrategias de Contingencia:</strong> <ul> <li>Estrategias de marketing enfocadas en los beneficios diferenciadores.</li> <li>Colaboraciones con asociaciones estudiantiles y universidades.</li> <li>Inversión en seguridad y optimización tecnológica para garantizar una plataforma estable.</li> <li>Mejora continua del algoritmo de IA basado en retroalimentación de usuarios.</li> </ul> |
 
+# P2-Insumo de prueba de Usabilidad: Interfaz de Usuario
+## Prototipo Funcional
+
+Para probar el “prototipo” debe estar logueado y registrado como vendedor y ahi si cuando suba un producto entonces saldrá la alerta.
+
+[**Link a página desplegada**](https://mercampus.com)
+
+# P3-Calidad del software
+
+## Análisis Estático de Código  
+
+Para mantener la calidad del código y evitar errores antes de su ejecución, utilizamos herramientas de análisis estático.  
+
+### **1. Herramientas utilizadas**
+- **ESLint** → Detecta errores en código JavaScript/React.  
+- **Prettier** → Formatea el código automáticamente para mantener un estilo consistente.  
+
+### **2. Configuración de ESLint**
+- Se usa el preset **Airbnb o Standard**, con las reglas personalizadas del equipo.  
+- Se ejecuta automáticamente antes de cada commit usando **Husky y lint-staged**.  
+
+### **3. Configuración de Prettier**
+- Se activa en conjunto con ESLint para corregir errores de formato.  
+- Se ejecuta antes de los commits para evitar código mal formateado en el repositorio.  
+
+### **4. Justificación**
+El uso de ESLint y Prettier ayuda a detectar errores antes de que el código se ejecute, garantizando consistencia en el proyecto y reduciendo problemas en producción.  
+
+## Reglas de Nombramiento para el Proyecto
+
+Para mantener un código limpio y coherente, seguimos los siguientes estándares de nombramiento:
+
+### **1. Archivos y Carpetas**
+- Los **componentes React** deben estar en **PascalCase** (ej: `ProductCard.js`).
+- Los **hooks** deben comenzar con `use` y estar en **camelCase** (ej: `useAuth.js`).
+- Las **carpetas** deben estar en **kebab-case** (ej: `components/`, `services/`).
+
+### **2. Variables y Funciones**
+- Variables y funciones en **camelCase** (ej: `getUser()`).
+- Constantes globales en **UPPER_CASE** (ej: `API_URL`).
+- Propiedades de objetos en **camelCase** (ej: `user.businessName`).
+
+### **3. Estilos**
+- Los archivos de estilos deben llamarse igual que su componente con `.module.css` o `.module.scss` (ej: `ProductCard.module.css`).
+- Se recomienda usar **Tailwind CSS** o **CSS Modules** para evitar conflictos de nombres.
+
+### **4. Reglas de ESLint**
+- Se usa ESLint con el preset de **Airbnb o Standard**.
+- El código debe estar formateado con **Prettier** para mantener consistencia.
+
+
+## Estrategia de Branching en Git  
+
+Para mantener un flujo de trabajo ordenado, seguimos la siguiente estrategia de branching:  
+
+### **1. Ramas Principales**
+- **`main`** → Contiene el código estable listo para producción.  
+- **`develop`** → Rama de desarrollo donde se integran las funcionalidades antes de ir a `main`.  
+
+### **2. Ramas de Características (Feature Branches)**
+- Cada nueva funcionalidad o corrección se desarrolla en una rama separada
+
+- Una vez terminada, se hace un **Pull Request (PR) a `develop`**.  
+
+### **3. Flujo de Integración**
+1. Un desarrollador crea una **feature branch** y trabaja en ella.  
+2. Cuando está lista, hace un **PR a `develop`**.  
+3. Se revisa el código y, tras la aprobación, se fusiona en `develop`.  
+4. **Cuando `develop` tiene varias funcionalidades listas, se fusiona con `main`**.  
+
+### **4. Reglas de Protección**
+- No se permite hacer **commits directos a `main` o `develop`**.  
+- Todo código debe pasar por **Pull Requests con revisión de pares**.  
+- Solo se fusiona a `main` si el código pasó pruebas en GitHub Actions y tiene aprobación de al menos un revisor.  
+
+### **5. Justificación**
+Este flujo asegura que:
+✅ El código en `main` siempre esté estable.  
+✅ Los desarrolladores trabajen en paralelo sin conflictos.  
+✅ Se eviten errores en producción mediante revisiones y pruebas automáticas.  
 
 
 
