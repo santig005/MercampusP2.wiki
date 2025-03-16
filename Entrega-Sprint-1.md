@@ -131,7 +131,7 @@ El código se organiza siguiendo una estructura modular basada en **sustantivos*
 /src  
 - /components → Componentes reutilizables  
 - /pages → Páginas de Next.js  
-- /services → Funciones para llamadas a APIs  
+- /api → Funciones para llamadas a APIs  
 - /utils → Utilidades y helpers  
 - /hooks → Hooks personalizados  
 - /styles → Estilos globales y módulos CSS  
