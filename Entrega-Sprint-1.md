@@ -142,15 +142,15 @@ Las importaciones dentro de los archivos se ordenan **alfabéticamente** y se se
 A continuación, se presenta un mapeo entre las historias de usuario y los archivos de código asociados:  
 | Historia de Usuario | Posible Ubicación del Código |
 |---------------------|----------------------------|
-| **H15 - Visualizar descripción** | `/pages/product/[id].js` (Página de detalle del producto) |
+| **H15 - Visualizar descripción** | `/pages/products/product/[id].js` (Página de detalle del producto) |
 | **H14 - Visualizar Imagen** | `/components/ProductImage.js` (Componente de imagen) |
 | **H04 - Editar Descripción** | `/components/EditDescription.js`, `/services/productService.js` (Llamada API para editar) |
 | **H03 - Cargar Descripción** | `/components/ProductForm.js`, `/services/productService.js` |
 | **H02 - Borrar Imagen** | `/components/ProductImage.js`, `/services/imageService.js` |
-| **H09 - Deshabilitar vendedores** | `/pages/admin/vendors.js`, `/services/vendorService.js` |
+| **H09 - Deshabilitar vendedores** | `/pages/sellers/approving.js`, `/services/sellerService.js` |
 | **H06 - Escribir a un vendedor para comentarle el caso** | `/components/SendMessage.js`, `/services/messageService.js` |
 | **H08 - Generar notificación de texto no adecuado** | `/services/notificationService.js`, `/hooks/useTextModeration.js` |
-| **H07 - Analizar texto de productos con IA para detectar contenido no adecuado** | `/services/textAnalysisService.js`, `/hooks/useTextModeration.js` |
+| **H07 - Analizar texto de productos con IA para detectar contenido no adecuado** | `/services/awsComprehend.js`, `/hooks/useTextModeration.js` |
 | **H05 - Ver reportes de textos posiblemente inapropiados** | `/pages/admin/reports.js`, `/components/ReportList.js` |
 
 ## 8. Pruebas Unitarias  
