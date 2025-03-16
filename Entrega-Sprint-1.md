@@ -105,7 +105,49 @@ Para mantener un flujo de trabajo ordenado, seguimos la siguiente estrategia de 
 Este flujo asegura que:
 - El código en `main` siempre esté estable.  
 - Los desarrolladores trabajen en paralelo sin conflictos.  
-- Se eviten errores en producción mediante revisiones y pruebas automáticas.  
+- Se eviten errores en producción mediante revisiones y pruebas automáticas.
+
+
+# P4 - Pruebas unitarias
+
+## 1. Manejo de Excepciones  
+El proyecto implementa un manejo robusto de excepciones, especialmente en la interacción con APIs. Se utilizan bloques `try-catch` en las solicitudes asíncronas y se gestionan los errores de forma adecuada, asegurando que cada API devuelva respuestas estructuradas y comprensibles. En caso de fallos, se capturan y registran los errores sin exponer información sensible.  
+
+## 2. Mensajes de Error  
+Los mensajes de error son claros, concisos y significativos, proporcionando información útil para la depuración sin saturar la interfaz de usuario ni los registros del servidor. Se emplean estados y `toast` notifications en el frontend para mostrar mensajes comprensibles al usuario cuando una acción no puede completarse.  
+
+## 3. Comentarios en el Código  
+El código está bien documentado en español, con comentarios detallados en cada función y componente tanto en el backend como en el frontend. Se explican las responsabilidades de cada archivo y su interacción dentro del sistema. Además, se sigue la filosofía de "comentarios útiles", evitando descripciones redundantes o innecesarias.  
+
+## 4. Indentación y Formato  
+Se mantiene una indentación consistente con **ESLint y Prettier** para garantizar un código limpio y bien estructurado. Además, se aplican reglas de formato adecuadas en archivos `.js/.ts/.tsx`, asegurando coherencia en todo el proyecto.  
+
+## 5. Convención de Nombres  
+Se sigue la convención **camelCase** para variables y funciones, mientras que los componentes de React utilizan **PascalCase**. Las rutas de las API están en **kebab-case** para mantener uniformidad en los endpoints.  
+
+## 6. Organización del Proyecto  
+El código se organiza siguiendo una estructura modular basada en **sustantivos**, donde las carpetas principales agrupan funcionalidades específicas. Se aplica una arquitectura escalable con la siguiente estructura:
+
+/src
+/components → Componentes reutilizables
+/pages → Páginas de Next.js
+/services → Funciones para llamadas a APIs
+/utils → Utilidades y helpers
+/hooks → Hooks personalizados
+/styles → Estilos globales y módulos CSS
+
+Las importaciones dentro de los archivos se ordenan **alfabéticamente** y se separan por bloques (dependencias externas, módulos internos, estilos).
+
+## 7. Relación entre Código y Requerimientos  
+A continuación, se presenta un mapeo entre las historias de usuario y los archivos de código asociados:  
+
+
+## 8. Pruebas Unitarias  
+Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest y React Testing Library** para validar su correcto funcionamiento. Los datos de prueba incluyen diferentes escenarios de entrada y salida esperados. 
+
+![Captura de pantalla 2025-03-16 152453](https://github.com/user-attachments/assets/2906eca7-765d-4c0f-987f-ec0bea4475b9)
+
+
 
 
 
