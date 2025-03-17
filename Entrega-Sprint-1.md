@@ -144,16 +144,16 @@ Las importaciones dentro de los archivos se ordenan **alfabéticamente** y se se
 A continuación, se presenta un mapeo entre las historias de usuario y los archivos de código asociados:  
 | Historia de Usuario | Posible Ubicación del Código |
 |---------------------|----------------------------|
-| **H15 - Visualizar descripción** | `/pages/products/product/[id].js` (Página de detalle del producto) |
+| **H15 - Visualizar descripción** | `/app/products/product/[id].js` (Página de detalle del producto) |
 | **H14 - Visualizar Imagen** | `/components/ProductImage.js` (Componente de imagen) |
 | **H04 - Editar Descripción** | `/components/EditDescription.js`, `/services/productService.js` (Llamada API para editar) |
 | **H03 - Cargar Descripción** | `/components/ProductForm.js`, `/services/productService.js` |
 | **H02 - Borrar Imagen** | `/components/ProductImage.js`, `/services/imageService.js` |
-| **H09 - Deshabilitar vendedores** | `/pages/sellers/approving.js`, `/services/sellerService.js` |
+| **H09 - Deshabilitar vendedores** | `/app/sellers/approving.js`, `/services/sellerService.js` |
 | **H06 - Escribir a un vendedor para comentarle el caso** | `/components/SendMessage.js`, `/services/messageService.js` |
-| **H08 - Generar notificación de texto no adecuado** | `/services/notificationService.js`, `/hooks/useTextModeration.js` |
-| **H07 - Analizar texto de productos con IA para detectar contenido no adecuado** | `/services/awsComprehend.js`, `/hooks/useTextModeration.js` |
-| **H05 - Ver reportes de textos posiblemente inapropiados** | `/pages/admin/reports.js`, `/components/ReportList.js` |
+| **H08 - Generar notificación de texto no adecuado** | `/services/notificationService.js`, `/services/useTextModeration.js` |
+| **H07 - Analizar texto de productos con IA para detectar contenido no adecuado** | `/services/awsComprehend.js`, `/services/useTextModeration.js` |
+| **H05 - Ver reportes de textos posiblemente inapropiados** | `/app/admin/reports.js`, `/components/ReportList.js` |
 
 ## 8. Pruebas Unitarias  
 Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest y React Testing Library** para validar su correcto funcionamiento. Los datos de prueba incluyen diferentes escenarios de entrada y salida esperados. 
