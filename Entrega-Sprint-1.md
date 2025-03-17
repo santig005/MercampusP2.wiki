@@ -157,6 +157,7 @@ A continuación, se presenta un mapeo entre las historias de usuario y los archi
 Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest y React Testing Library** para validar su correcto funcionamiento. Los datos de prueba incluyen diferentes escenarios de entrada y salida esperados. 
 
 ![Captura de pantalla 2025-03-16 152453](https://github.com/user-attachments/assets/2906eca7-765d-4c0f-987f-ec0bea4475b9)
+![image](https://github.com/user-attachments/assets/0fef9458-40b1-4361-b00f-3a9dc741265a)
 
 
 
