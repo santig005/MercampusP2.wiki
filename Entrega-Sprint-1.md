@@ -172,7 +172,7 @@ Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest
 # Ceremonias
 El medio más usado para las ceremonias es informal, por medio de Whatsapp, a pesar de lo informal mediante este logramos estar al tanto de novedades, resolver problemas y fijar prioridades, representando un promedio de más de mensajes diarios incluso en fines de semana, con participación activa de todos los integrantes. Incluso a veces se realizan llamadas por este mismo canal con los mismos propósitos
 
-![Imagen de WhatsApp 2025-03-16 a las 23 42 19_8b63941e](https://github.com/user-attachments/assets/43de85ec-8219-4c31-8502-4d2981c0de82)
+![Imagen de WhatsApp 2025-03-16 a las 23 45 33_6da4d9ac](https://github.com/user-attachments/assets/b82f0985-b104-4785-a6cd-f15566255385)
 
 Espacio de trabajo presencial
 
