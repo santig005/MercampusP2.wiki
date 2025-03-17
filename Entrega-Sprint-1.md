@@ -122,23 +122,23 @@ Los mensajes de error son claros, concisos y significativos, proporcionando info
 El código está bien documentado en inglés, con comentarios detallados en cada función y componente tanto en el backend como en el frontend. Se explican las responsabilidades de cada archivo y su interacción dentro del sistema. Además, se sigue la filosofía de "comentarios útiles", evitando descripciones redundantes o innecesarias.  
 
 ## 4. Indentación y Formato  
-Se mantiene una indentación consistente con **ESLint y Prettier** para garantizar un código limpio y bien estructurado. Además, se aplican reglas de formato adecuadas en archivos `.js/.ts/.tsx`, asegurando coherencia en todo el proyecto.  
+Se mantiene una indentación consistente con **ESLint y Prettier** para garantizar un código limpio y bien estructurado. Además, se aplican reglas de formato adecuadas en archivos `.js/.jsx`, asegurando coherencia en todo el proyecto.  
 
 ## 5. Convención de Nombres  
-Se sigue la convención **camelCase** para variables y funciones, mientras que los componentes de React utilizan **PascalCase**. Las rutas de las API están en **kebab-case** para mantener uniformidad en los endpoints.  
+Se sigue la convención **camelCase** para variables y funciones, mientras que los componentes de React utilizan **PascalCase**. Las rutas de las API están en **camelCase** para mantener uniformidad en los endpoints.  
 
 ## 6. Organización del Proyecto  
 El código se organiza siguiendo una estructura modular basada en **sustantivos**, donde las carpetas principales agrupan funcionalidades específicas. Se aplica una arquitectura escalable con la siguiente estructura:
 
 /src  
 - /components → Componentes reutilizables  
-- /pages → Páginas de Next.js  
+- /app → Páginas de Next.js  
 - /api → Funciones para llamadas a APIs  
 - /utils → Utilidades y helpers  
-- /hooks → Hooks personalizados  
-- /styles → Estilos globales y módulos CSS  
+- /services → servicios personalizados  
+- /context → contextos globales  
 
-Las importaciones dentro de los archivos se ordenan **alfabéticamente** y se separan por bloques (dependencias externas, módulos internos, estilos).
+Las importaciones dentro de los archivos se ordenan **alfabéticamente** y se separan por bloques (dependencias externas, módulos internos).
 
 ## 7. Relación entre Código y Requerimientos  
 A continuación, se presenta un mapeo entre las historias de usuario y los archivos de código asociados:  
