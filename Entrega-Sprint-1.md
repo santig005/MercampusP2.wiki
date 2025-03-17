@@ -1,3 +1,6 @@
+# Backlog
+El backlog, lo hicimos en azure, lo puede visitar aquí: [Link a backlog](https://dev.azure.com/sjgomeza/Mercampus/_boards/board/t/Mercampus%20Team/Epics)
+
 # P1-Primera version del plan de negocio
 
 |**Sección**  |**Item**  |
@@ -166,10 +169,10 @@ Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest
 
 
 
-
-
-
 # Ceremonias
+![20250314_172050](https://github.com/user-attachments/assets/19c5dd00-029b-4d15-a744-e215e0e61ac8)
+
+
 ## Poker Planning
 ![Captura de pantalla 2025-03-13 211407](https://github.com/user-attachments/assets/61c709cd-5805-4530-918d-db3325221afa)
 ![Captura de pantalla 2025-03-13 211454](https://github.com/user-attachments/assets/502b97ea-54a3-454e-a6d5-2e7785f197ec)
