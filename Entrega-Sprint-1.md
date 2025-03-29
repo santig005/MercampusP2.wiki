@@ -163,6 +163,11 @@ Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest
 
 ![Captura de pantalla 2025-03-16 152453](https://github.com/user-attachments/assets/2906eca7-765d-4c0f-987f-ec0bea4475b9)
 ![image](https://github.com/user-attachments/assets/0fef9458-40b1-4361-b00f-3a9dc741265a)
+![Captura de pantalla 2025-03-29 172259](https://github.com/user-attachments/assets/3bc586f8-df3f-42fc-9592-92ddfe58a6e7)
+![Captura de pantalla 2025-03-29 172252](https://github.com/user-attachments/assets/2710f974-4cc4-42cc-a96f-41c29372264d)
+![Captura de pantalla 2025-03-29 171159](https://github.com/user-attachments/assets/2914441f-7abc-48c9-9890-3ff63bb2d092)
+
+
 
 
 
