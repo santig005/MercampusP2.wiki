@@ -160,12 +160,55 @@ A continuación, se presenta un mapeo entre las historias de usuario y los archi
 
 ## 8. Pruebas Unitarias  
 Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest y React Testing Library** para validar su correcto funcionamiento. Los datos de prueba incluyen diferentes escenarios de entrada y salida esperados. 
+ 
+## Prueba #1
+- **Prueba:** Se verificó que la IA identifique correctamente textos ofensivos o no permitidos.  
+- **Input probado:**  
+  - ✅ `"Galletas rellenas de amor."`  
+  - ❌ `"Se*o."` (Inapropiado)  
+- **Error encontrado:** La IA tenía dificultades para detectar frases con jerga de Colombia.  
+- **Corrección:** Se Implementó una blacklist.
 
 ![Captura de pantalla 2025-03-16 152453](https://github.com/user-attachments/assets/2906eca7-765d-4c0f-987f-ec0bea4475b9)
-![image](https://github.com/user-attachments/assets/0fef9458-40b1-4361-b00f-3a9dc741265a)
+
+## Prueba #2
+- **Prueba:** Se comprobó que las imágenes de los productos se muestren correctamente.  
+- **Input probado:**  
+  - ✅ `imagen.jpg` (Formato válido)  
+  - ❌ `imagen.tiff` (Formato no soportado)  
+  - ❌ `imagen_5MB.png` (Tamaño demasiado grande)  
+- **Error encontrado:** Las imágenes en formato TIFF o de gran tamaño no cargaban correctamente.  
+- **Corrección:** Se añadieron validaciones para formatos soportados (`jpg, png`) y se implementó compresión de imágenes grandes.
 ![Captura de pantalla 2025-03-29 172259](https://github.com/user-attachments/assets/3bc586f8-df3f-42fc-9592-92ddfe58a6e7)
-![Captura de pantalla 2025-03-29 172252](https://github.com/user-attachments/assets/2710f974-4cc4-42cc-a96f-41c29372264d)
+![Captura de pantalla 2025-03-16 192846](https://github.com/user-attachments/assets/e79d3a98-4e05-4451-af3a-9e18880f125f)
+
+## Prueba #3
+- **Prueba:** Se validó la eliminación de imágenes de productos.  
+- **Input probado:**  
+  - ✅ `imagen123.jpg`  
+  - ❌ `imagen_no_existente.png`  
+- **Error encontrado:** Algunas imágenes se eliminaban de la interfaz pero no del servidor.  
+- **Corrección:** Se mejoró la sincronización entre la base de datos y el servidor para eliminar la imagen completamente.
 ![Captura de pantalla 2025-03-29 171159](https://github.com/user-attachments/assets/2914441f-7abc-48c9-9890-3ff63bb2d092)
+
+## Prueba #4 y #5
+- **Prueba:** Se validó que los cambios en la descripción se guarden y reflejen correctamente.  
+- **Input probado:**  
+  - ✅ `"Nueva descripción con más detalles sobre el producto."`  
+  - ✅ `"@#$%^&*"` (Caracteres especiales)  
+  - ✅ `""` (Descripción vacía)
+- **Error encontrado:** No permitía descripciones vacías.  
+- **Corrección:** Se añadieron validaciones para evitar errores con descripciones en blanco.  
+------------------------------------------------------------------------------------------------
+- **Prueba:** Se verificó que la descripción del producto se cargue correctamente en la interfaz.  
+- **Input probado:**  
+  - ✅ `"Galletas hechas con amor"` (Texto válido)  
+  - ❌ `""` (Vacío)  
+- **Error encontrado:** Cuando la descripción estaba vacía, el sistema mostraba un espacio en blanco en lugar de un mensaje.  
+- **Corrección:** Se implementó `"Sin descripción disponible"` cuando el campo está vacío.  
+
+![Captura de pantalla 2025-03-29 170756](https://github.com/user-attachments/assets/30c25089-63ba-4e5a-8a5d-c654e7c0af3a)
+
 
 
 
