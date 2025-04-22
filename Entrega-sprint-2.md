@@ -28,7 +28,7 @@ Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de 
 | 2     | Stands en campus y primeros talleres presenciales.               |
 | 3–4   | Optimización de campañas según resultados iniciales.             |
 | 5–6   | Email marketing y ampliación de alianzas con organizaciones.     |
-| 7+    | Escalamiento a nuevas facultades y réplicas en otras universidades. |
+| 7+    | Escalamiento a nuevas universidades. |
 
 ---
 
@@ -36,27 +36,26 @@ Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de 
 
 ### 7.1 Presupuesto pre‑operación
 
-| Rubros                                            | Propio (USD) | Otras fuentes (USD) | Total (USD) |
+| Rubros                                            | Propio (COP) | Otras fuentes (USD) | Total (USD) |
 |---------------------------------------------------|------------:|--------------------:|------------:|
-| PERSONAL                                          |      8 000  |                 0   |      8 000  |
-| EQUIPOS                                           |      2 000  |                 0   |      2 000  |
-| SOFTWARE (hosting, dominios, licencias IA)        |      1 500  |                 0   |      1 500  |
-| MATERIALES (promos, flyers)                       |        200  |                 0   |        200  |
-| SERVICIOS TÉCNICOS (consultorías IA)               |      1 000  |                 0   |      1 000  |
-| VIAJES y stands                                   |        300  |                 0   |        300  |
-| **TOTAL pre‑operación**                           |             |                      | **13 000**  |
+| PERSONAL                                          |      20´000.000  |                 0   |      20´000.000  |
+| EQUIPOS                                           |      8´000.000  |                 0   |      8´000.000   |
+| SOFTWARE (hosting, dominios, licencias IA)        |      1´000.000  |                 0   |      1´000.00  |
+| MATERIALES (promos, flyers)                       |        600.000  |                 0   |        600.000  |
+| VIAJES y stands                                   |        1´000.000  |                 0   |        1´000.000  |
+| **TOTAL pre‑operación**                           |             |                      | **30´600.000**  |
 
 ### 7.2 Presupuesto de operación
 
 #### Costos fijos mensuales
 
-| Rubro                                              | Valor mensual (USD) |
+| Rubro                                              | Valor mensual (COP) |
 |----------------------------------------------------|--------------------:|
-| Hosting AWS, dominio y SSL                         |               100   |
-| API de moderación IA (detección de contenido)      |               150   |
-| Marketing digital continuo                         |               200   |
-| Mantenimiento y actualizaciones                    |                50   |
-| **Total costos fijos**                             |             **500** |
+| Hosting AWS, dominio y SSL                         |               300.000   |
+| API de moderación IA (detección de contenido)      |               100.000   |
+| Marketing digital continuo                         |               300.000   |
+| Mantenimiento y actualizaciones                    |                50.000   |
+| **Total costos fijos**                             |             **750.000** |
 
 #### Costos variables por transacción / cliente
 
