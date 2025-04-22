@@ -4,7 +4,7 @@
 Dar a conocer Mercampus entre la comunidad universitaria piloto y atraer tanto a vendedores como a compradores dentro del campus, utilizando canales digitales y alianzas estratégicas.
 
 **Público objetivo:**  
-Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de la universidad piloto.
+Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de la universidad piloto. Para mejor alcance de la estrategia de marketing se segmentará el público en un radio de 2km a la redonde de la universidad piloto.
 
 **Mensaje clave:**  
 “Mercampus: tu mercado dentro del campus, seguro y fácil de usar gracias a IA que cuida tu contenido.”
@@ -13,12 +13,12 @@ Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de 
 
 | Canal                                       | Táctica                                                                                         | Costo estimado |
 |---------------------------------------------|-------------------------------------------------------------------------------------------------|---------------:|
-| Redes sociales (Instagram, TikTok)          | • Publicaciones orgánicas con testimonios.<br>• Ads segmentados por universidad y carrera.      |     $300 USD   |
-| WhatsApp/Telegram                           | • Grupos oficiales de la universidad.<br>• Mensajes broadcast con descuentos.                   |      $50 USD   |
-| Alianzas con organizaciones estudiantiles   | • Stands informativos en eventos y ferias universitarias.<br>• Talleres presenciales.           |     $200 USD   |
-| Email interno (newsletter)                  | • Campaña de bienvenida a usuarios.<br>• Correos mensuales con top ofertas.                    |      $50 USD   |
-| Marketing de contenidos                     | • Blog en la plataforma con tips (vender más, seguridad en campus).<br>• SEO básico.           |     $100 USD   |
-| **Total presupuesto de marketing**          |                                                                                                 |   **$700 USD** |
+| Redes sociales (Instagram, TikTok)          | • Publicaciones orgánicas con testimonios.<br>• Ads segmentados por universidad y carrera.      |     $300.000 COP   |
+| WhatsApp                                    | • Grupos oficiales de la universidad.<br>• Mensajes broadcast con descuentos.                   |      $50.000 COP  |
+| Alianzas con organizaciones estudiantiles   | • Stands informativos en eventos y ferias universitarias.<br>• Talleres presenciales.           |     $200.000 COP   |
+| Email interno (newsletter)                  | • Campaña de bienvenida a usuarios.<br>• Correos mensuales con top ofertas.                    |      $50.000 COP   |
+| Marketing de contenidos                     | • Blog en la plataforma con tips (vender más, seguridad en campus).<br>• SEO básico.           |     $100.000 COP   |
+| **Total presupuesto de marketing**          |                                                                                                 |   **$700 COP** |
 
 ### 6.2 Cronograma de acciones
 
