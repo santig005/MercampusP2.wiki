@@ -18,7 +18,7 @@ Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de 
 | Alianzas con organizaciones estudiantiles   | • Stands informativos en eventos y ferias universitarias.<br>• Talleres presenciales.           |     $200.000 COP   |
 | Email interno (newsletter)                  | • Campaña de bienvenida a usuarios.<br>• Correos mensuales con top ofertas.                    |      $50.000 COP   |
 | Marketing de contenidos                     | • Blog en la plataforma con tips (vender más, seguridad en campus).<br>• SEO básico.           |     $100.000 COP   |
-| **Total presupuesto de marketing**          |                                                                                                 |   **$700 COP** |
+| **Total presupuesto de marketing**          |                                                                                                 |   **$700.000 COP** |
 
 ### 6.2 Cronograma de acciones
 
