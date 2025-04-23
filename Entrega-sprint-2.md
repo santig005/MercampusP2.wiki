@@ -59,37 +59,38 @@ Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de 
 
 #### Costos variables por transacción / cliente
 
-| Rubro                                                      | Valor por unidad (USD) |
+| Rubro                                                      | Valor por unidad (COP) |
 |------------------------------------------------------------|-----------------------:|
-| Comisión por venta (5 % sobre ticket promedio de $20)     |                      1 |
-| Soporte en eventos especiales                              |                      5 |
+| Soporte en eventos especiales                              |                  15.000 |
 
 ### 7.3 Proyección primer año de operación
 
 #### Productos/servicios y valor unitario
 
-| Producto/Servicio           | Valor por unidad/cliente (USD) |
+| Producto/Servicio           | Valor por unidad/cliente (COP) |
 |-----------------------------|-------------------------------:|
-| Suscripción Premium         |                  10 / mes     |
-| Comisión por venta          |                   1 / transacción |
-| Espacios publicitarios      |                  50 / mes     |
+| Suscripción Premium         |                  25.000 / mes     |
+| Espacios publicitarios      |                  50.000 / mes     |
+
 
 #### Proyección mensual (12 meses)
 
-| Mes | Subscrip. activas | Ventas estimadas | Ingresos (USD) | Egresos (USD) | Balance (USD) |
-|----:|------------------:|-----------------:|--------------:|-------------:|--------------:|
-|   1 |                10 |              100 |           200 |          500 |         –300  |
-|   2 |                25 |              250 |           500 |          500 |            0  |
-|   3 |                40 |              400 |           900 |          500 |          400  |
-|   4 |                60 |              600 |        1 600 |          500 |        1 100  |
-|   5 |                80 |              800 |        2 400 |          500 |        1 900  |
-|   6 |               100 |            1 000 |        3 000 |          500 |        2 500  |
-|   7 |               120 |            1 200 |        3 800 |          500 |        3 300  |
-|   8 |               140 |            1 400 |        4 600 |          500 |        4 100  |
-|   9 |               160 |            1 600 |        5 400 |          500 |        4 900  |
-|  10 |               180 |            1 800 |        6 200 |          500 |        5 700  |
-|  11 |               190 |            1 900 |        6 900 |          500 |        6 400  |
-|  12 |               200 |            2 000 |        7 800 |          500 |        7 300  |
+| Mes | Subscrip. activas | Ventas estimadas | Ingresos (COP) | Egresos (COP) | Balance (COP)   |
+|----:|------------------:|-----------------:|--------------:|-------------:|----------------:|
+|   1 |                10 |              100 |      200 000  |    750 000   |      –550 000   |
+|   2 |                25 |              250 |      500 000  |    750 000   |      –250 000   |
+|   3 |                40 |              400 |      900 000  |    750 000   |       150 000   |
+|   4 |                60 |              600 |    1 600 000  |    750 000   |       850 000   |
+|   5 |                80 |              800 |    2 400 000  |    750 000   |     1 650 000   |
+|   6 |               100 |            1 000 |    3 000 000  |    750 000   |     2 250 000   |
+|   7 |               120 |            1 200 |    3 800 000  |    750 000   |     3 050 000   |
+|   8 |               140 |            1 400 |    4 600 000  |    750 000   |     3 850 000   |
+|   9 |               160 |            1 600 |    5 400 000  |    750 000   |     4 650 000   |
+|  10 |               180 |            1 800 |    6 200 000  |    750 000   |     5 450 000   |
+|  11 |               190 |            1 900 |    6 900 000  |    750 000   |     6 150 000   |
+|  12 |               200 |            2 000 |    7 800 000  |    750 000   |     7 050 000   |
 
-**Punto de equilibrio:**  
-Se alcanza alrededor del mes 2, cuando los ingresos igualan los egresos y a partir de ahí el proyecto genera flujo positivo.
+- **Ingresos (COP):** calculados como _Subscrip. activas_ × 25 000 COP.  
+- **Egresos (COP):** costos fijos mensuales constantes de 750 000 COP.  
+- **Balance (COP):** Ingresos – Egresos.
+
