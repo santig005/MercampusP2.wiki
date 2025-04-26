@@ -1,3 +1,117 @@
+# Casos de Prueba
+
+### H21 NF - La plataforma debe de ser intuitiva
+
+| **ID caso de prueba**  | **H21** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará la respuesta del sistema ante la interfaz de usuario, verificando que sea clara y fácil de usar. |
+| **Pasos y condiciones ejecución** | 1. Acceder a la plataforma. <br> 2. Navegar por las secciones principales de la página (Antojitos, Vendedores, Gestión Vendedor). <br> 3. Probar la rapidez de la navegación y la carga de las páginas (máximo 1.5 segundos). |
+| **Resultado esperado**  | La plataforma debe cargar las secciones rápidamente y la navegación debe ser fluida. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Victor Villadiego |
+| **Responsable ejecución** | Victor Villadiego |
+| **Comentarios**         | El diseño debe seguir los principios de accesibilidad y simplicidad. |
+
+---
+
+### H20 NF - Cada usuario no puede acceder a páginas que no le permitan su rol
+
+| **ID caso de prueba**  | **H20** |
+|------------------------|-----------------------|
+| **Descripción**         | Se probará la respuesta del sistema al intentar acceder a páginas restringidas según el rol del usuario. |
+| **Pasos y condiciones ejecución** | 1. Iniciar sesión como un usuario con rol específico (ej. comprador). <br> 2. Intentar acceder a la página de administración o de vendedores. <br> 3. Verificar que se muestre un mensaje de error. |
+| **Resultado esperado**  | El usuario no podrá acceder a las páginas que no le están permitidas según su rol y recibirá un mensaje de error. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gómez |
+| **Responsable ejecución** | Santiago Gómez |
+| **Comentarios**         | Debe garantizarse que los permisos estén correctamente configurados. |
+
+---
+
+### H19 NF - El sistema debe estar disponible 24/7
+
+| **ID caso de prueba**  | **H19** |
+|------------------------|-----------------------------|
+| **Descripción**         | Se probará la disponibilidad del sistema en un entorno de producción. |
+| **Pasos y condiciones ejecución** | 1. Realizar pruebas de acceso en diferentes horarios. <br> 2. Probar el acceso en diferentes dispositivos.|
+| **Resultado esperado**  | El sistema debe estar disponible sin interrupciones y los mecanismos de recuperación deben funcionar correctamente. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Jacobo Zuluaga |
+| **Responsable ejecución** | Jacobo Zuluaga  |
+| **Comentarios**         | El monitoreo y recuperación ante fallos deben estar bien configurados. |
+
+---
+
+### H18 - Generar estadísticas básicas
+
+| **ID caso de prueba**  | **H18** |
+|------------------------|------------------------------|
+| **Descripción**         | Se probará la generación y visualización de estadísticas sobre publicaciones y clicks a contactos con el vendedor en el sistema. |
+| **Pasos y condiciones ejecución** | 1. Iniciar sesión en Google Analytics. <br> 2. Acceder al dashboard de estadísticas. <br> 3. Verificar que las métricas se actualicen en tiempo real. |
+| **Resultado esperado**  | El sistema debe mostrar métricas actualizadas y representaciones gráficas con la información correcta sobre publicaciones y ventas. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Victor Villadiego |
+| **Responsable ejecución** | Victor Villadiego |
+| **Comentarios**         | Integración de herramientas de visualización como Apache ECharts. |
+
+---
+
+### H16 - Habilitar Vendedores
+
+| **ID caso de prueba**  | **H16** |
+|------------------------|-------------------------|
+| **Descripción**         | Se probará la habilitación de un vendedor para gestionar productos en la plataforma. |
+| **Pasos y condiciones ejecución** | 1. Acceder al formulario de registro como vendedor. <br> 2. Completar el formulario de registro. <br> 3. Validar que el administrador apruebe el registro. |
+| **Resultado esperado**  | El vendedor debe ser registrado correctamente y pasar por un flujo de validación manual por parte del administrador. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Victor Villadiego |
+| **Responsable ejecución** | Victor Villadiego |
+| **Comentarios**         | Asegurar la creación de la tabla "sellers" en la base de datos. |
+
+---
+
+### H11 - Generar notificaciones de imágenes de productos no adecuadas
+
+| **ID caso de prueba**  | **H11** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará la notificación al vendedor cuando una imagen de producto no es aprobada. |
+| **Pasos y condiciones ejecución** | 1. Subir una imagen inapropiada para un producto. <br> 2. Verificar que el sistema envíe una notificación al vendedor. |
+| **Resultado esperado**  | El vendedor debe recibir una notificación detallada sobre el rechazo de la imagen y la opción de reemplazarla. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Jacobo Zuluaga |
+| **Responsable ejecución** | Jacobo Zuluaga |
+| **Comentarios**         | Integración de AWS Rekognition para analizar las imágenes. |
+
+---
+
+### H10 - Analizar imágenes de productos con IA para detectar contenido no adecuado
+
+| **ID caso de prueba**  | **H10** |
+|------------------------|----------------------------|
+| **Descripción**         | Se probará el análisis automático de imágenes de productos para detectar contenido inapropiado. |
+| **Pasos y condiciones ejecución** | 1. Subir una imagen inapropiada (ej. con contenido violento). <br> 2. Verificar que la imagen sea bloqueada automáticamente. <br> 3. Confirmar que el sistema muestre un mensaje claro al usuario. |
+| **Resultado esperado**  | La imagen inapropiada debe ser bloqueada y el sistema debe mostrar un mensaje informando sobre el rechazo. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gómez |
+| **Responsable ejecución** | Santiago Gómez |
+| **Comentarios**         | Asegurar integración con AWS Rekognition y reglas de moderación. |
+
+---
+
 ## 6. Estrategia de Marketing y Ventas
 
 **Objetivo general:**  
