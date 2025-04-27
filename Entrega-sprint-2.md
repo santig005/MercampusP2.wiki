@@ -208,3 +208,37 @@ Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de 
 - **Egresos (COP):** costos fijos mensuales constantes de 750 000 COP.  
 - **Balance (COP):** Ingresos – Egresos.
 
+---
+
+## 9. Pruebas Unitarias Automáticas de Software   
+Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest** para validar su correcto funcionamiento. Los datos de prueba incluyen diferentes escenarios de entrada y salida esperados. Se utilizaron pruebas unitarias para asegurar que cada componente del sistema funcione de manera aislada y correcta, permitiendo detectar errores tempranos y garantizando la calidad del código.
+
+### Prueba #1 - Habilitar Vendedores  
+- **Prueba:** Se verificó que el administrador sea capaz de habilitar un vendedor desde su dashboard a través de un switch.  
+- **Input probado:**  
+  - ✅ Activación del switch para habilitar o deshabilitar al vendedor en el dashboard del administrador.  
+- **Error encontrado:** Ningún error, el administrador pudo habilitar correctamente al vendedor mediante el switch.  
+- **Corrección:** Ninguna, la prueba fue exitosa.  
+
+![image](https://github.com/user-attachments/assets/6610bf7a-aa0d-4326-b0db-479901c2969d)
+
+### Prueba #2 - Generar notificaciones de imágenes de productos no adecuadas  
+- **Prueba:** Se verificó que el sistema envíe notificaciones cuando una imagen de producto no cumpla con las políticas.  
+- **Input probado:**  
+  - ✅ Imagen de producto apropiada.  
+  - ❌ Imagen de producto con contenido inapropiado (violento).  
+- **Error encontrado:** Ningún error, el sistema notificó correctamente la imagen inapropiada.  
+- **Corrección:** Ninguna, la prueba fue exitosa.
+
+
+![Captura de pantalla 2025-04-27 172603](https://github.com/user-attachments/assets/822c8eb5-fb27-46f9-b718-b4029679f74c)
+
+### Prueba #3 - Analizar imágenes de productos con IA para detectar contenido no adecuado  
+- **Prueba:** Se verificó que la IA detectara imágenes inapropiadas correctamente.  
+- **Input probado:**  
+  - ✅ Imagen de producto sin contenido inapropiado.  
+  - ❌ Imagen de producto con contenido no adecuado (violento).  
+- **Error encontrado:** Ningún error, la IA bloqueó correctamente las imágenes inapropiadas.  
+- **Corrección:** Ninguna, la prueba fue exitosa.
+
+![Captura de pantalla 2025-04-27 172328](https://github.com/user-attachments/assets/e6186619-66a3-464c-ac54-efbc06a00c6d)
