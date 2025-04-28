@@ -3,7 +3,7 @@
 El backlog, lo hicimos en azure, lo puede visitar aquí: [Link a backlog](https://dev.azure.com/sjgomeza/Mercampus/_boards/board/t/Mercampus%20Team/Epics)
 
 ## Revisión del sprint 1
-Se han revisado los entregables del Sprint 1 (documentados en la Wiki/Readme). Los ajustes son menores y principalmente contextuales para asegurar la coherencia con los avances del Sprint 2. La funcionalidad de moderación de texto (GPT-3.5) se considera la base sobre la cual se construye la moderación de imágenes del Sprint 2. Las pruebas y documentación del Sprint 1 (como las pruebas unitarias #1 en el Readme) siguen siendo válidas y forman parte del histórico del proyecto.
+Se han revisado los entregables del Sprint 1 (documentados en la Wiki/Readme). Los ajustes son menores y principalmente contextuales para asegurar la coherencia con los avances del Sprint 2. La funcionalidad de moderación de texto se considera la base sobre la cual se construye la moderación de imágenes del Sprint 2. Las pruebas y documentación del Sprint 1 (como las pruebas unitarias #1 en el Readme) siguen siendo válidas y forman parte del histórico del proyecto.
 
 # Protocolo de Pruebas de Usabilidad (Planificación)
 
@@ -30,7 +30,7 @@ Se realizarán pruebas de usabilidad remotas moderadas con 5 participantes que c
 - **Personas**:
   - 1 Moderador: Guiará la sesión, dará las instrucciones y realizará preguntas.
   - 1+ Observador/Tomador de Notas: Registrará observaciones clave, tiempos y respuestas.
-  - 5 Usuarios: Estudiantes universitarios (vendedores potenciales o actuales de Mercampus).
+  - 3 Usuarios: Estudiantes universitarios (vendedores potenciales o actuales de Mercampus).
 - **Equipos**:
   - Computadora del moderador con conexión a internet estable y software de videollamada.
   - Computadora del participante con conexión a internet estable, micrófono y navegador web.
