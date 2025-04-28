@@ -1,4 +1,7 @@
 # Sprint 2
+## Backlog
+El backlog, lo hicimos en azure, lo puede visitar aquí: [Link a backlog](https://dev.azure.com/sjgomeza/Mercampus/_boards/board/t/Mercampus%20Team/Epics)
+
 ## Revisión del sprint 1
 Se han revisado los entregables del Sprint 1 (documentados en la Wiki/Readme). Los ajustes son menores y principalmente contextuales para asegurar la coherencia con los avances del Sprint 2. La funcionalidad de moderación de texto (GPT-3.5) se considera la base sobre la cual se construye la moderación de imágenes del Sprint 2. Las pruebas y documentación del Sprint 1 (como las pruebas unitarias #1 en el Readme) siguen siendo válidas y forman parte del histórico del proyecto.
 
@@ -358,3 +361,10 @@ Cada fragmento de código ha sido sometido a pruebas unitarias utilizando **Jest
 - **Corrección:** Ninguna, la prueba fue exitosa.
 
 ![Captura de pantalla 2025-04-27 172328](https://github.com/user-attachments/assets/e6186619-66a3-464c-ac54-efbc06a00c6d)
+
+# Ceremonias
+El medio más usado para las ceremonias es informal, por medio de Whatsapp, a pesar de lo informal mediante este logramos estar al tanto de novedades, resolver problemas y fijar prioridades, representando un promedio de más de mensajes diarios incluso en fines de semana, con participación activa de todos los integrantes. Incluso a veces se realizan llamadas por este mismo canal con los mismos propósitos
+
+Espacio de trabajo presencial (Se presentaron muchos otros espacios similares pero no se cayo en cuenta de tomar fotografías)
+![WhatsApp Image 2025-04-28 at 01 27 49](https://github.com/user-attachments/assets/8b8c5b27-b6ad-4614-a715-478b69500156)
+
