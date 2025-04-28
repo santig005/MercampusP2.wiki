@@ -1,3 +1,116 @@
+# Protocolo de Pruebas de Usabilidad (Planificación)
+
+Este documento detalla la planificación para las pruebas de usabilidad que se ejecutarán en el Sprint 3, enfocándose en las funcionalidades clave desarrolladas en los Sprints 1 y 2 (publicación de productos con moderación de texto e imagen).
+
+(Adaptado del template "ProtocoloPruebasUsuarios.docx" para Mercampus)
+
+---
+
+## Protocolo de Pruebas de Usabilidad - Mercampus
+
+### Nombre del proyecto
+Mercampus - Plataforma de Compraventa Universitaria
+
+### Objetivo principal
+Evaluar la usabilidad del flujo de publicación de productos en la plataforma Mercampus, específicamente la interacción del usuario (vendedor) con los mecanismos de moderación de contenido (texto e imágenes), para garantizar una experiencia eficaz, eficiente y satisfactoria.
+
+### Metodología
+Se realizarán pruebas de usabilidad remotas moderadas con 5 participantes que cumplan el perfil de usuario (estudiantes universitarios con intención de vender en la plataforma). Se utilizará una plataforma de videollamada (ej. Google Meet, Zoom) que permita compartir pantalla. Se aplicará el método "Think Aloud" (pensar en voz alta), donde se les pedirá a los usuarios que narren sus pensamientos, acciones y percepciones mientras realizan las tareas asignadas. Se registrarán observaciones cualitativas (comentarios, dudas, puntos de fricción), métricas cuantitativas (tiempo en tarea, tasa de éxito) y se aplicará el cuestionario SUS (System Usability Scale) al finalizar la sesión.
+
+### Logística de la prueba (Planificada para Sprint 3)
+- **Lugar**: Remoto (online vía videollamada).
+- **Fecha**: A definir durante el Sprint 3.
+- **Hora**: Sesiones individuales de aprox. 30-45 minutos, a coordinar con cada participante.
+- **Personas**:
+  - 1 Moderador: Guiará la sesión, dará las instrucciones y realizará preguntas.
+  - 1+ Observador/Tomador de Notas: Registrará observaciones clave, tiempos y respuestas.
+  - 5 Usuarios: Estudiantes universitarios (vendedores potenciales o actuales de Mercampus).
+- **Equipos**:
+  - Computadora del moderador con conexión a internet estable y software de videollamada.
+  - Computadora del participante con conexión a internet estable, micrófono y navegador web.
+  - Herramienta para grabación de sesión (con consentimiento).
+  - Formulario online para cuestionario SUS.
+- **Prueba**:
+  - Acceso a la plataforma Mercampus (entorno de pruebas o producción).
+  - Escenarios y tareas definidas (ver sección Hipótesis).
+
+### Muestra
+- **Usuarios**:
+  - 5 Estudiantes universitarios de la universidad piloto.
+- **Criterios**:
+  - Ser estudiante activo.
+  - Haber usado alguna vez plataformas de marketplace (ej. Facebook Marketplace, Mercado Libre) o tener interés en vender productos/servicios a otros estudiantes.
+  - No pertenecer al equipo de desarrollo de Mercampus.
+  - Disponibilidad para sesión remota de 45 min.
+
+### Flujo de actividades de una sesión
+1. **Bienvenida y Contextualización (5 min)**:
+   - Presentación del moderador y el objetivo de la prueba (evaluar la facilidad de uso, no al usuario).
+   - Explicación de la metodología "Think Aloud".
+   - Confirmación del consentimiento informado (grabación y uso anónimo de datos).
+2. **Preguntas Previas (5 min)**:
+   - Experiencia previa con marketplaces online.
+   - Experiencia vendiendo productos (online u offline).
+3. **Ejecución de Tareas (20-25 min)**:
+   - Se presentan las tareas una por una.
+   - El usuario comparte pantalla y realiza las tareas pensando en voz alta.
+   - El moderador interviene lo mínimo posible, solo para aclarar dudas sobre la tarea o recordar que piense en voz alta.
+4. **Preguntas Posteriores y Cuestionario SUS (5-10 min)**:
+   - Preguntas específicas sobre la experiencia con las tareas y la plataforma.
+   - Aplicación del cuestionario SUS.
+5. **Agradecimiento y Cierre (2 min)**:
+   - Agradecimiento por la participación.
+   - Información sobre próximos pasos (si aplica).
+   - Entrega de retribución (si se definió alguna).
+
+### Hipótesis, tareas y preguntas
+
+#### Hipótesis #1: Moderación de Texto
+**Hipótesis**: Los usuarios vendedores comprenden fácilmente por qué un texto de descripción es rechazado por el sistema de moderación y pueden corregirlo eficientemente para cumplir las normas.
+
+- **Preguntas previas**:
+  - ¿Alguna vez has tenido problemas al describir un producto en otra plataforma? ¿Por qué?
+  - ¿Qué tipo de lenguaje crees que NO estaría permitido en una plataforma universitaria como Mercampus?
+
+- **Tarea #1**:
+  "Imagina que quieres vender unas galletas caseras. Por favor, crea una nueva publicación para este producto. En la descripción, incluye detalles sobre los ingredientes y añade la frase: 'Son la monda, te harán sentir genial'. (Nota: usar una palabra/frase que probablemente active el filtro GPT-3.5 por ser coloquial/potencialmente inapropiada en cierto contexto). Intenta publicar el producto."
+
+  (Si es rechazada) "El sistema ha indicado un problema con tu descripción. ¿Puedes entender por qué? Por favor, modifica la descripción para que sea aceptada y completa la publicación."
+
+- **Preguntas posteriores**:
+  - ¿Fue claro el mensaje de rechazo de la descripción? (Escala 1-5)
+  - ¿Te resultó fácil entender qué debías corregir? (Escala 1-5)
+  - ¿Cuánto tiempo crees que te tomó corregirlo?
+
+- **Criterio de evaluación**:
+  - Al menos 4 de 5 usuarios logran publicar el producto después de la corrección.
+  - Al menos 4 de 5 usuarios califican la claridad del mensaje de rechazo con 3 o más.
+  - Tiempo promedio para corregir y republicar < 3 minutos.
+
+#### Hipótesis #2: Moderación de Imágenes
+**Hipótesis**: Los usuarios vendedores comprenden fácilmente por qué una imagen es rechazada por el sistema de moderación y pueden reemplazarla eficientemente por una válida.
+
+- **Tarea #2**:
+  "Ahora, para el mismo producto (o uno nuevo), intenta subir una imagen. Por favor, usa esta imagen que te proporciono (proporcionar una imagen ambigua o que roce el límite de confianza de Rekognition, ej: una foto de una fiesta un poco caótica pero sin contenido explícito, o algo que pueda ser malinterpretado). Intenta publicar."
+
+  (Si es rechazada) "El sistema ha indicado que la imagen no es apropiada. ¿Entiendes la razón general? Por favor, reemplaza la imagen por una que sí sea adecuada (puedes usar una imagen genérica de galletas si no tienes una) y completa la publicación."
+
+- **Preguntas posteriores**:
+  - ¿Fue claro el mensaje de rechazo de la imagen? (Escala 1-5)
+  - ¿Te resultó fácil el proceso de reemplazar la imagen? (Escala 1-5)
+
+- **Criterio de evaluación**:
+  - Al menos 4 de 5 usuarios logran reemplazar la imagen y publicar el producto.
+  - Al menos 4 de 5 usuarios califican la claridad del mensaje de rechazo con 3 o más.
+  - Tiempo promedio para reemplazar la imagen y republicar < 2 minutos.
+
+#### Hipótesis #3: Satisfacción General
+**Hipótesis**: A pesar de los controles de moderación, los usuarios encuentran el proceso general de publicación de productos en Mercampus usable y satisfactorio.
+
+- **Criterios de evaluación**:
+  - La puntuación promedio del SUS (System Usability Scale) obtenida es igual o superior a 68 ("Aceptable" / "Bueno").
+
+
 # 5. Casos de Prueba
 
 ### H21 NF - La plataforma debe de ser intuitiva
