@@ -1,8 +1,11 @@
+# Sprint 2
+## Revisión del sprint 1
+Se han revisado los entregables del Sprint 1 (documentados en la Wiki/Readme). Los ajustes son menores y principalmente contextuales para asegurar la coherencia con los avances del Sprint 2. La funcionalidad de moderación de texto (GPT-3.5) se considera la base sobre la cual se construye la moderación de imágenes del Sprint 2. Las pruebas y documentación del Sprint 1 (como las pruebas unitarias #1 en el Readme) siguen siendo válidas y forman parte del histórico del proyecto.
+
 # Protocolo de Pruebas de Usabilidad (Planificación)
 
 Este documento detalla la planificación para las pruebas de usabilidad que se ejecutarán en el Sprint 3, enfocándose en las funcionalidades clave desarrolladas en los Sprints 1 y 2 (publicación de productos con moderación de texto e imagen).
 
-(Adaptado del template "ProtocoloPruebasUsuarios.docx" para Mercampus)
 
 ---
 
@@ -36,7 +39,7 @@ Se realizarán pruebas de usabilidad remotas moderadas con 5 participantes que c
 
 ### Muestra
 - **Usuarios**:
-  - 5 Estudiantes universitarios de la universidad piloto.
+  - 3 Estudiantes universitarios de la universidad piloto.
 - **Criterios**:
   - Ser estudiante activo.
   - Haber usado alguna vez plataformas de marketplace (ej. Facebook Marketplace, Mercado Libre) o tener interés en vender productos/servicios a otros estudiantes.
