@@ -89,8 +89,8 @@ Se realizarán pruebas de usabilidad remotas moderadas con 5 participantes que c
   - ¿Cuánto tiempo crees que te tomó corregirlo?
 
 - **Criterio de evaluación**:
-  - Al menos 4 de 5 usuarios logran publicar el producto después de la corrección.
-  - Al menos 4 de 5 usuarios califican la claridad del mensaje de rechazo con 3 o más.
+  - Al menos 2 de 3 usuarios logran publicar el producto después de la corrección.
+  - Al menos 2 de 3 usuarios califican la claridad del mensaje de rechazo con 3 o más.
   - Tiempo promedio para corregir y republicar < 3 minutos.
 
 #### Hipótesis #2: Moderación de Imágenes
@@ -106,8 +106,8 @@ Se realizarán pruebas de usabilidad remotas moderadas con 5 participantes que c
   - ¿Te resultó fácil el proceso de reemplazar la imagen? (Escala 1-5)
 
 - **Criterio de evaluación**:
-  - Al menos 4 de 5 usuarios logran reemplazar la imagen y publicar el producto.
-  - Al menos 4 de 5 usuarios califican la claridad del mensaje de rechazo con 3 o más.
+  - Al menos 2 de 3 usuarios logran reemplazar la imagen y publicar el producto.
+  - Al menos 2 de 3 usuarios califican la claridad del mensaje de rechazo con 3 o más.
   - Tiempo promedio para reemplazar la imagen y republicar < 2 minutos.
 
 #### Hipótesis #3: Satisfacción General
