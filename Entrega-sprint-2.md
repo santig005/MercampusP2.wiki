@@ -9,17 +9,6 @@ Se han revisado los entregables del Sprint 1 (documentados en la Wiki/Readme). L
 
 Este documento detalla la planificación para las pruebas de usabilidad que se ejecutarán en el Sprint 3, enfocándose en las funcionalidades clave desarrolladas en los Sprints 1 y 2 (publicación de productos con moderación de texto e imagen).
 
-
----
-
-¡Perfecto! Aquí está el protocolo actualizado con todos tus cambios:
-
----
-
-# Protocolo de Pruebas de Usabilidad (Planificación)
-
-Este documento detalla la planificación para las pruebas de usabilidad que se ejecutarán en el Sprint 3, enfocándose en las funcionalidades clave desarrolladas en los Sprints 1 y 2 (publicación de productos con moderación de texto e imagen).
-
 ---
 
 ## Protocolo de Pruebas de Usabilidad - Mercampus
