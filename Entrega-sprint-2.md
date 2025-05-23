@@ -114,8 +114,29 @@ Se realizarán pruebas de usabilidad **presenciales** moderadas con **5 particip
     - Al menos **3 de 5** usuarios califican la claridad del mensaje de rechazo con 3 o más.
     - Tiempo promedio para reemplazar la imagen y republicar < 2 minutos.
 
-#### Hipótesis #3: Satisfacción General
-**Hipótesis**: A pesar de los controles de moderación, los usuarios encuentran el proceso general de publicación de productos en Mercampus usable y satisfactorio al utilizarlo desde sus teléfonos móviles.
+- **Tarea #3**:
+    "Imagina que has estado vendiendo en Mercampus durante un tiempo y quieres ver cómo te ha ido y qué podrías mejorar.
+    1.  Accede a tu Dashboard de Vendedor (puedes encontrarlo en el menú lateral).
+    2.  Observa brevemente las estadísticas y gráficos que se muestran sobre tus contactos y productos.
+    3.  Ahora, localiza y utiliza el botón 'Generar Insights' para obtener un análisis más detallado y recomendaciones de la IA.
+    4.  Una vez generados, revisa los insights y las recomendaciones que te proporciona la plataforma. Cuéntanos qué te parecen."
+
+- **Preguntas posteriores**:
+    - ¿Te resultó fácil encontrar y utilizar la función 'Generar Insights'? (Escala 1-5)
+    - ¿Los insights y recomendaciones generados fueron claros y fáciles de entender? (Escala 1-5)
+    - ¿Consideras que la información y las recomendaciones proporcionadas son útiles para mejorar tus ventas o tu estrategia en Mercampus? ¿Por qué sí o por qué no?
+    - ¿Hubo alguna recomendación específica que te pareció particularmente útil o que podrías implementar?
+    - ¿El tiempo que tardó en generar los insights te pareció razonable?
+    - ¿Hay algo que mejorarías o añadirías a esta sección de insights?
+
+- **Criterio de evaluación**:
+    - Al menos **3 de 5** usuarios logran generar y revisar los insights.
+    - Al menos **3 de 5** usuarios califican la claridad de los insights y recomendaciones con 3 o más.
+    - Al menos **3 de 5** usuarios expresan verbalmente que encuentran la funcionalidad útil o potencialmente útil.
+    - El feedback cualitativo indica que los usuarios comprenden el propósito de los insights y pueden identificar al menos una recomendación como potencialmente accionable.
+
+#### Hipótesis #4: Satisfacción General
+**Hipótesis**: A pesar de los controles de moderación y explorando las nuevas funcionalidades de gestión, los usuarios encuentran el proceso general de uso de Mercampus como vendedor (publicación, gestión de dashboard e insights) usable y satisfactorio al utilizarlo desde sus teléfonos móviles.
 
 - **Criterios de evaluación**:
     - La puntuación promedio del SUS (System Usability Scale) obtenida es igual o superior a 68 ("Aceptable" / "Bueno").
