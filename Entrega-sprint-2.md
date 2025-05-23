@@ -114,6 +114,14 @@ Se realizarán pruebas de usabilidad **presenciales** moderadas con **5 particip
     - Al menos **3 de 5** usuarios califican la claridad del mensaje de rechazo con 3 o más.
     - Tiempo promedio para reemplazar la imagen y republicar < 2 minutos.
 
+#### **Hipótesis #3: Generación y Utilidad de Insights del Dashboard**
+**Hipótesis**: Los usuarios vendedores encuentran útil y comprensible la funcionalidad de 'Generar Insights' en su dashboard, y consideran que el análisis y las recomendaciones proporcionadas por la IA son valiosos para tomar decisiones y mejorar sus ventas.
+
+- **Preguntas previas (adicionales a las generales)**:
+    - ¿Sueles revisar estadísticas o analíticas de tus ventas en otras plataformas o negocios que hayas tenido?
+    - ¿Qué tipo de información consideras más útil para entender el rendimiento de tus ventas?
+    - ¿Qué esperarías de una función que te 'genera insights' sobre tus ventas aquí en Mercampus?
+
 - **Tarea #3**:
     "Imagina que has estado vendiendo en Mercampus durante un tiempo y quieres ver cómo te ha ido y qué podrías mejorar.
     1.  Accede a tu Dashboard de Vendedor (puedes encontrarlo en el menú lateral).
