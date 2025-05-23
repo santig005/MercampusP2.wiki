@@ -1,8 +1,17 @@
 # Evidencias de ceremononias
+## Reuniones de teams
+![image](https://github.com/user-attachments/assets/683138b5-7876-4b51-85a0-7ca0284a1806)
 
-# Casos de prueba
-# Pruebas Unitarias Automáticas de Software
-# Resultados pruebas de usabilidad
+![image](https://github.com/user-attachments/assets/133d191e-b7ba-4719-bf44-94bd025863e6)
+
+![image](https://github.com/user-attachments/assets/1a9e6bbd-c6ec-4344-bdd9-e5c307c4b2f1)
+
+![image](https://github.com/user-attachments/assets/ad7e463a-7c0b-427d-b498-24743355265d)
+
+# Casos de prueba diseñados y ejecutados para el sprint actual
+# Pruebas Automáticas de Software
+# Versión final del Plan de Negocios
+# Resultados Pruebas de Usabilidad
 
 ## Informe de Resultados de Pruebas de Usabilidad – Mercampus (Sprint 3)
 
@@ -194,3 +203,6 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 ### 7. Anexos
 
 *   Fotografías tomadas durante las sesiones.
+
+# Manual de Usuario
+# Despliegue de la aplicación
