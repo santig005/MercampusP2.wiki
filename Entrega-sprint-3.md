@@ -48,11 +48,11 @@ Se realizaron pruebas de usabilidad **presenciales** moderadas.
 **3.1. Participantes:**
 *   **Número:** 5 estudiantes universitarios.
 *   **Perfil:** Estudiantes activos de la universidad piloto, con experiencia previa o interés claro en vender productos/servicios a otros estudiantes (potenciales vendedores de Mercampus). Ninguno pertenecía al equipo de desarrollo.
-    *   **Usuario 1 (Carlos):** Estudia ingeniería, vende ocasionalmente apuntes y gadgets.
-    *   **Usuario 2 (Laura):** Estudia diseño, vende ilustraciones y repostería casera.
-    *   **Usuario 3 (Andrés):** Estudia economía, interesado en vender libros de segunda mano.
-    *   **Usuario 4 (Sofía):** Estudia comunicación, vende ropa que ya no usa y bisutería artesanal.
-    *   **Usuario 5 (Mateo):** Estudia gastronomía, busca vender postres y comidas preparadas.
+    *   **Usuario 1 (Carlos):** Estudia ingeniería civil, vende ocasionalmente apuntes.
+    *   **Usuario 2 (Laura):** Estudia derecho, le gustaría vender repostería casera.
+    *   **Usuario 3 (Andrés):** Estudia economía, ha pensado en vender burritos en la u.
+    *   **Usuario 4 (Sofía):** Estudia comunicación social, vende accesorios pero más que todo por whatsapp o por instagram.
+    *   **Usuario 5 (Mateo):** Estudia ingeniería de sistemas, aún no sabe qué pero le gustaría vender en un futuro.
 
 **3.2. Entorno y Equipos:**
 *   **Lugar:** Espacios comunes de la universidad (cafetería, biblioteca).
