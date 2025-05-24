@@ -204,6 +204,21 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 
 *   Fotografías tomadas durante las sesiones.
 
+![WhatsApp Image 2025-05-21 at 18 08 56 (1)](https://github.com/user-attachments/assets/f5105756-36d3-45b5-8965-cc18fb659e11)
+![WhatsApp Image 2025-05-21 at 18 08 56 (2)](https://github.com/user-attachments/assets/b13b5ed2-aaa2-43c4-92a7-b856e487dc03)
+![WhatsApp Image 2025-05-21 at 18 08 56 (3)](https://github.com/user-attachments/assets/8eac28bf-e3db-4580-b4bc-5ace12b25583)
+![WhatsApp Image 2025-05-21 at 20 25 00](https://github.com/user-attachments/assets/01b342a9-6ad1-4543-9dc7-b65373f139c2)
+![WhatsApp Image 2025-05-21 at 20 25 01](https://github.com/user-attachments/assets/59e07ffa-3c3f-4bcc-b1b9-d6e2a0065093)
+![WhatsApp Image 2025-05-21 at 20 25 01 (1)](https://github.com/user-attachments/assets/bfd6a730-eed5-4e74-ae5c-3cc70b655f5a)
+![WhatsApp Image 2025-05-21 at 20 25 01 (2)](https://github.com/user-attachments/assets/996acbcf-8510-4e53-ab5b-5b6e47f13053)
+![WhatsApp Image 2025-05-21 at 20 25 01 (3)](https://github.com/user-attachments/assets/6b14c468-9132-47ff-8003-5a942d2a27df)
+![WhatsApp Image 2025-05-21 at 20 25 01 (4)](https://github.com/user-attachments/assets/e15f94e3-9314-4ff2-bd07-b6cbedd3e707)
+![WhatsApp Image 2025-05-20 at 17 12 32](https://github.com/user-attachments/assets/54a84b31-23a2-4123-b281-2daa6d39e95c)
+![WhatsApp Image 2025-05-20 at 17 12 33](https://github.com/user-attachments/assets/d45b203e-a573-47d8-a68a-17f62e21d33b)
+![WhatsApp Image 2025-05-20 at 17 12 33 (1)](https://github.com/user-attachments/assets/4a31bf7d-7cdd-4eae-b8ea-f88b5f477037)
+![WhatsApp Image 2025-05-21 at 18 08 56](https://github.com/user-attachments/assets/fe6f9f6d-38ca-4784-9382-7404ac83a86f)
+
 # Manual de Usuario
 [Link a Manual de usuario](https://github.com/santig005/MercampusP2/wiki/Manual-de-usuario)
 # Despliegue de la aplicación
+[Página de Mercampus](www.mercampus.com)
