@@ -205,4 +205,5 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 *   Fotografías tomadas durante las sesiones.
 
 # Manual de Usuario
+[Link a Manual de usuario](https://github.com/santig005/MercampusP2/wiki/Manual-de-usuario)
 # Despliegue de la aplicación
