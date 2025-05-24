@@ -241,7 +241,6 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 - **Alianzas alternativas:** negociar con clubes estudiantiles y profesores para acceso a eventos internos si las organizaciones principales fallan.  
 - **Monitoreo continuo y pivote rápido:** análisis semanal de métricas de uso y ajuste de tácticas en función de resultados reales.
 
----
 
 ## 9. Viabilidad del proyecto
 
