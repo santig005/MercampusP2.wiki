@@ -223,3 +223,37 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 [Link a Manual de usuario](https://github.com/santig005/MercampusP2/wiki/Manual-de-usuario)
 # Despliegue de la aplicación
 [Página de Mercampus](www.mercampus.com)
+
+#Plan de negocio
+## 8. Riesgos y Contingencias
+
+### Análisis de Riesgos  
+- **Baja adopción de la plataforma:** los estudiantes pueden no registrarse o preferir canales existentes (WhatsApp, Facebook).  
+- **Competencia informal:** grupos y tiendas físicas dentro del campus podrían retener a compradores y vendedores.  
+- **Fallas o sesgos en la IA de moderación:** falsos positivos que rechacen contenido válido o falsos negativos que permitan publicaciones inadecuadas.  
+- **Sobrecostos operativos:** los costos fijos (hosting, licencias IA) o variables (soporte en eventos) pueden dispararse frente a lo presupuestado.  
+- **Retrasos en alianzas:** demoras en autorización de stands o acuerdos con organizaciones estudiantiles pueden afectar la visibilidad inicial.
+
+### Estrategias de Contingencia  
+- **Refuerzo de marketing boca-a-oreja:** incentivos a primeros usuarios (referral) y testimonios para aumentar la adopción.  
+- **Plan B de moderación híbrida:** combinar IA con revisión manual de publicaciones críticas durante los primeros meses.  
+- **Ajuste de presupuesto:** reorientar parte de los fondos de pre-operación a marketing si los costos operativos crecen más de un 10 %.  
+- **Alianzas alternativas:** negociar con clubes estudiantiles y profesores para acceso a eventos internos si las organizaciones principales fallan.  
+- **Monitoreo continuo y pivote rápido:** análisis semanal de métricas de uso y ajuste de tácticas en función de resultados reales.
+
+---
+
+## 9. Viabilidad del proyecto
+
+Con los supuestos de crecimiento y costos definidos, Mercampus muestra viabilidad financiera y operativa:
+
+- **Punto de equilibrio operativo:**  
+  - Se alcanza cuando los ingresos mensuales igualan los egresos (750 000 COP) en el mes 3 (balance positivo a partir de entonces).  
+- **Margen de rentabilidad:**  
+  - A partir del mes 4, el margen (Ingresos – Egresos) supera el 100 % de los costos fijos mensuales, generando flujo de caja positivo.  
+- **Sensibilidad a variaciones:**  
+  - Un 20 % menos de suscriptores retrasaría el punto de equilibrio al mes 4, pero aún mantendría rentabilidad en el año 1.  
+- **Factores de éxito adicionales:**  
+  - Alianzas sólidas con colectivos estudiantiles y optimización continua de la IA, que reducen riesgos de moderación.
+
+En conjunto, los indicadores financieros y operativos confirman que, bajo los escenarios planteados, Mercampus es un proyecto viable y escalable dentro del entorno universitario.  
