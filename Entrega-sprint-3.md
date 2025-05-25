@@ -61,7 +61,7 @@ Se realizaron pruebas de usabilidad **presenciales** moderadas.
     *   **Usuario 2 (Laura):** Estudia derecho, le gustaría vender repostería casera.
     *   **Usuario 3 (Andrés):** Estudia economía, ha pensado en vender burritos en la u.
     *   **Usuario 4 (Sofía):** Estudia comunicación social, vende accesorios pero más que todo por whatsapp o por instagram.
-    *   **Usuario 5 (Mateo):** Estudia ingeniería de sistemas, aún no sabe qué pero le gustaría vender en un futuro.
+    *   **Usuario 5 (Camilo):** Estudia ingeniería de sistemas, aún no sabe qué pero le gustaría vender en un futuro.
 
 **3.2. Entorno y Equipos:**
 *   **Lugar:** Espacios comunes de la universidad (cafetería, biblioteca).
@@ -95,7 +95,7 @@ Los participantes realizaron las siguientes tareas clave:
 | Laura   | "Son la monda..."           | Sí               | Sí ("Son deliciosas...")       | 1 min 45 seg                  | 5                                  | "Ah, claro, 'la monda' es muy informal. Entendible el rechazo."                      |
 | Andrés  | "Son la monda..."           | Sí               | Sí ("Una delicia...")          | 2 min 10 seg                  | 4                                  | "El mensaje fue claro, aunque me costó un poco pensar en otra palabra al instante."     |
 | Sofía   | "Son la monda..."           | Sí               | Sí ("Exquisitas...")           | 1 min 30 seg                  | 5                                  | "Súper fácil de entender por qué lo rechazó. Lo cambié rápido."                      |
-| Mateo   | "Son la monda..."           | Sí               | Sí ("Las mejores...")          | 1 min 55 seg                  | 4                                  | "Ok, entiendo. La palabra no era adecuada. El mensaje fue bastante directo."         |
+| Camilo   | "Son la monda..."           | Sí               | Sí ("Las mejores...")          | 1 min 55 seg                  | 4                                  | "Ok, entiendo. La palabra no era adecuada. El mensaje fue bastante directo."         |
 
 *   **Resultados Cuantitativos:**
     *   Usuarios cuyo texto fue (correctamente) rechazado y corrigieron exitosamente: **4 de 4** (100%).
@@ -117,7 +117,7 @@ Los participantes realizaron las siguientes tareas clave:
 | Laura   | Sí                | Sí                | 55 seg           | 5                      | "Entendí al toque. El proceso de cambiarla fue muy rápido."               |
 | Andrés  | Sí                | Sí                | 1 min 05 seg     | 4                      | "Sí, se entendió. Quizás podría dar un poquito más de detalle, pero bien." |
 | Sofía   | Sí                | Sí                | 1 min 00 seg     | 5                      | "Perfecto, mensaje claro y fácil de cambiar la imagen."                     |
-| Mateo   | Sí                | Sí                | 1 min 15 seg     | 4                      | "Comprensible. No tuve problemas en reemplazarla."                          |
+| Camilo   | Sí                | Sí                | 1 min 15 seg     | 4                      | "Comprensible. No tuve problemas en reemplazarla."                          |
 
 *   **Resultados Cuantitativos:**
     *   Usuarios que reemplazaron exitosamente la imagen: **5 de 5** (100%).
@@ -136,7 +136,7 @@ Los participantes realizaron las siguientes tareas clave:
 | Laura   | Sí, intuitivo                      | 4                       | Sí, ayuda a enfocar.                  | Aceptable         | "Los gráficos ya dan info, pero los insights lo resumen bien. Lo usaría."           |
 | Andrés  | Sí, sin problema                   | 5                       | Sí, definitivamente.                  | Rápido            | "Ver qué productos preguntan más y las horas pico es oro. Los insights lo potencian." |
 | Sofía   | Sí, muy visible                    | 5                       | Sí, me parece muy práctico.           | Rápido            | "Me gustó mucho, especialmente las sugerencias de qué promocionar."                 |
-| Mateo   | Sí, lo encontré rápido             | 4                       | Sí, es un buen extra.                 | Aceptable         | "Interesante análisis, aunque algunas cosas ya las intuía. Las recomendaciones suman." |
+| Camilo   | Sí, lo encontré rápido             | 4                       | Sí, es un buen extra.                 | Aceptable         | "Interesante análisis, aunque algunas cosas ya las intuía. Las recomendaciones suman." |
 
 *   **Resultados Cuantitativos:**
     *   Usuarios que generaron y revisaron insights: **5 de 5** (100%).
@@ -155,7 +155,7 @@ Los participantes realizaron las siguientes tareas clave:
 | Laura   | 82.5           |
 | Andrés  | 75             |
 | Sofía   | 85             |
-| Mateo   | 77.5           |
+| Camilo   | 77.5           |
 | **Promedio** | **79.5**       |
 
 *   **Resultado:** La puntuación promedio del SUS fue de **79.5**.
@@ -204,19 +204,8 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 
 *   Fotografías tomadas durante las sesiones.
 
-![WhatsApp Image 2025-05-21 at 18 08 56 (2)](https://github.com/user-attachments/assets/b13b5ed2-aaa2-43c4-92a7-b856e487dc03)
-![WhatsApp Image 2025-05-21 at 18 08 56 (3)](https://github.com/user-attachments/assets/8eac28bf-e3db-4580-b4bc-5ace12b25583)
-![WhatsApp Image 2025-05-21 at 18 08 56](https://github.com/user-attachments/assets/fe6f9f6d-38ca-4784-9382-7404ac83a86f)
-![WhatsApp Image 2025-05-21 at 20 25 00](https://github.com/user-attachments/assets/01b342a9-6ad1-4543-9dc7-b65373f139c2)
-
-![WhatsApp Image 2025-05-21 at 20 25 01](https://github.com/user-attachments/assets/59e07ffa-3c3f-4bcc-b1b9-d6e2a0065093)
-![WhatsApp Image 2025-05-21 at 20 25 01 (1)](https://github.com/user-attachments/assets/bfd6a730-eed5-4e74-ae5c-3cc70b655f5a)
-![WhatsApp Image 2025-05-21 at 20 25 01 (2)](https://github.com/user-attachments/assets/996acbcf-8510-4e53-ab5b-5b6e47f13053)
-![WhatsApp Image 2025-05-21 at 20 25 01 (3)](https://github.com/user-attachments/assets/6b14c468-9132-47ff-8003-5a942d2a27df)
-![WhatsApp Image 2025-05-21 at 20 25 01 (4)](https://github.com/user-attachments/assets/e15f94e3-9314-4ff2-bd07-b6cbedd3e707)
-![WhatsApp Image 2025-05-20 at 17 12 32](https://github.com/user-attachments/assets/54a84b31-23a2-4123-b281-2daa6d39e95c)
-![WhatsApp Image 2025-05-20 at 17 12 33](https://github.com/user-attachments/assets/d45b203e-a573-47d8-a68a-17f62e21d33b)
-![WhatsApp Image 2025-05-20 at 17 12 33 (1)](https://github.com/user-attachments/assets/4a31bf7d-7cdd-4eae-b8ea-f88b5f477037)
+Usuario Camilo 
+![image](https://github.com/user-attachments/assets/ebfc05c0-f499-4d42-b0d6-3dd6c3a97b96)
 
 
 # Manual de Usuario
