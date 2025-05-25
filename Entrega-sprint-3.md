@@ -9,6 +9,57 @@
 ![image](https://github.com/user-attachments/assets/ad7e463a-7c0b-427d-b498-24743355265d)
 
 # Casos de prueba diseñados y ejecutados para el sprint actual
+##Casos de Prueba (Sprint 3)
+
+### H13 - Generar Insights de Rendimiento de Productos
+
+| **ID caso de prueba**  | **H13** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará la capacidad del sistema para analizar y generar insights sobre los productos más visitados de un vendedor y su comparativa de rendimiento mensual. |
+| **Pasos y condiciones ejecución** | 1. **Precondición:** El vendedor "VendedorConDatos01" tiene productos con visitas registradas en la última semana y el mes anterior. <br> 2. Iniciar sesión como "VendedorConDatos01". <br> 3. Navegar a la sección "Dashboard" o "Insights". <br> 4. Verificar la presencia de una sección "Productos Más Visitados". |
+| **Resultado esperado**  | El sistema debe mostrar una lista de los 5 productos más visitados del vendedor en la última semana, junto con datos comparativos de visitas/popularidad con el mes anterior para cada uno. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gomez |
+| **Responsable ejecución** | Santiago Gomez |
+| **Comentarios**         | Se requiere que el sistema registre las visitas a las páginas de producto. La comparativa debe ser clara (ej. % de cambio o valores absolutos). |
+
+---
+
+### H12 - Visualizar Insights de Rendimiento de Productos
+
+| **ID caso de prueba**  | **H12** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará la visualización de insights de rendimiento de productos para el vendedor, incluyendo la funcionalidad de filtros por rango de fechas. |
+| **Pasos y condiciones ejecución** | 1. **Precondición:** "VendedorConDatos01" está en la sección de "Insights" donde se muestran los "Top 5 Productos Visitados". <br> 2. Seleccionar un rango de fechas diferente en el filtro (ej. "Último mes"). <br> 3. Verificar que la lista de "Top 5 Productos Visitados" y sus comparativas se actualizan según el nuevo rango. <br> 4. **Precondición (caso sin datos):** Iniciar sesión como "VendedorSinDatos01" (sin visitas registradas). <br> 5. Navegar a la sección de "Insights". |
+| **Resultado esperado**  | Los insights (Top 5 productos más visitados y comparativas) deben actualizarse dinámicamente al aplicar filtros de rango de fechas. Si no hay datos para el periodo, se debe mostrar un mensaje informativo. Los gráficos (si aplican a esta sección específica) deben reflejar los datos filtrados. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gomez |
+| **Responsable ejecución** | Santiago Gomez |
+| **Comentarios**         | La actualización de datos por filtros debe ser eficiente. El "panel se actualiza automáticamente cada 2 horas" es un requisito no funcional que podría necesitar un caso de prueba técnico separado o una verificación a más largo plazo. |
+
+---
+
+### H17 - Descargar insights como PDF
+
+| **ID caso de prueba**  | **H17** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará la funcionalidad de descargar el dashboard/insights del vendedor en formato PDF. |
+| **Pasos y condiciones ejecución** | 1. **Precondición:** El vendedor "VendedorConDatos01" está en su "Dashboard de Vendedor" (o sección de "Insights") con datos y gráficos visibles. <br> 2. Localizar y hacer clic en el botón "Exportar como PDF". <br> 3. Abrir el archivo PDF descargado. <br> 4. **Caso sin datos:** Repetir pasos 2 y 3 con "VendedorSinDatos01" cuyo dashboard no tiene datos. |
+| **Resultado esperado**  | Se debe descargar un archivo PDF. El PDF debe contener una representación estática legible de los insights/dashboard visibles en pantalla al momento de la exportación, incluyendo gráficos convertidos a imágenes. Si no hay datos, el PDF debe indicarlo claramente. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gomez |
+| **Responsable ejecución** | Santiago Gomez |
+| **Comentarios**         | Verificar que el PDF respete el template diseñado y que los gráficos sean claros. Considerar el tamaño del archivo PDF generado. |
+
+---
+
+¡Listo! Ya están actualizados con los estados y responsables que solicitaste.
 # Pruebas Automáticas de Software
 # Versión final del Plan de Negocios
 # Resultados Pruebas de Usabilidad
