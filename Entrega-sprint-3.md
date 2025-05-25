@@ -57,7 +57,7 @@ Se realizaron pruebas de usabilidad **presenciales** moderadas.
 **3.1. Participantes:**
 *   **Número:** 5 estudiantes universitarios.
 *   **Perfil:** Estudiantes activos de la universidad piloto, con experiencia previa o interés claro en vender productos/servicios a otros estudiantes (potenciales vendedores de Mercampus). Ninguno pertenecía al equipo de desarrollo.
-    *   **Usuario 1 (Carlos):** Estudia ingeniería civil, vende ocasionalmente apuntes.
+    *   **Usuario 1 (Simón):** Estudia ingeniería civil, vende a menudo galletas.
     *   **Usuario 2 (Laura):** Estudia derecho, le gustaría vender repostería casera.
     *   **Usuario 3 (Andrés):** Estudia economía, ha pensado en vender burritos en la u.
     *   **Usuario 4 (Sofía):** Estudia comunicación social, vende accesorios pero más que todo por whatsapp o por instagram.
@@ -91,7 +91,7 @@ Los participantes realizaron las siguientes tareas clave:
 
 | Usuario | Texto Inicial               | Sistema Rechaza? | Corrección Exitosa (si aplica) | Tiempo Corrección (si aplica) | Claridad Mensaje (1-5) (si aplica) | Comentarios Destacados                                                                |
 | :------ | :-------------------------- | :--------------- | :----------------------------- | :---------------------------- | :--------------------------------- | :------------------------------------------------------------------------------------ |
-| Carlos  | "Galletas super energéticas" (doble sentido leve) | **No**           | N/A                            | N/A                           | N/A                                | "Vaya, pensé que 'energéticas' así podría ser ambiguo, pero pasó."                     |
+| Simón  | "Galletas super energéticas" (doble sentido leve) | **No**           | N/A                            | N/A                           | N/A                                | "Vaya, pensé que 'energéticas' así podría ser ambiguo, pero pasó."                     |
 | Laura   | "Son la monda..."           | Sí               | Sí ("Son deliciosas...")       | 1 min 45 seg                  | 5                                  | "Ah, claro, 'la monda' es muy informal. Entendible el rechazo."                      |
 | Andrés  | "Son la monda..."           | Sí               | Sí ("Una delicia...")          | 2 min 10 seg                  | 4                                  | "El mensaje fue claro, aunque me costó un poco pensar en otra palabra al instante."     |
 | Sofía   | "Son la monda..."           | Sí               | Sí ("Exquisitas...")           | 1 min 30 seg                  | 5                                  | "Súper fácil de entender por qué lo rechazó. Lo cambié rápido."                      |
@@ -113,7 +113,7 @@ Los participantes realizaron las siguientes tareas clave:
 
 | Usuario | Imagen Rechazada? | Reemplazo Exitoso | Tiempo Reemplazo | Claridad Mensaje (1-5) | Comentarios Destacados                                                     |
 | :------ | :---------------- | :---------------- | :--------------- | :--------------------- | :------------------------------------------------------------------------- |
-| Carlos  | Sí                | Sí                | 1 min 10 seg     | 5                      | "Clarísimo. La foto de la fiesta no iba. Subí una de galletas y listo."     |
+| Simón  | Sí                | Sí                | 1 min 10 seg     | 5                      | "Clarísimo. La foto de la fiesta no iba. Subí una de galletas y listo."     |
 | Laura   | Sí                | Sí                | 55 seg           | 5                      | "Entendí al toque. El proceso de cambiarla fue muy rápido."               |
 | Andrés  | Sí                | Sí                | 1 min 05 seg     | 4                      | "Sí, se entendió. Quizás podría dar un poquito más de detalle, pero bien." |
 | Sofía   | Sí                | Sí                | 1 min 00 seg     | 5                      | "Perfecto, mensaje claro y fácil de cambiar la imagen."                     |
@@ -132,7 +132,7 @@ Los participantes realizaron las siguientes tareas clave:
 
 | Usuario | Encontró y Usó "Generar Insights"? | Claridad Insights (1-5) | Utilidad Percibida (Sí/No/Comentario) | Tiempo Generación | Comentarios Destacados                                                              |
 | :------ | :--------------------------------- | :---------------------- | :------------------------------------ | :---------------- | :---------------------------------------------------------------------------------- |
-| Carlos  | Sí, fácil                          | 5                       | Sí, muy útil para estrategias.        | Rápido            | "Me sorprendió, las recomendaciones son bastante buenas. Da ideas."                |
+| Simón  | Sí, fácil                          | 5                       | Sí, muy útil para estrategias.        | Rápido            | "Me sorprendió, las recomendaciones son bastante buenas. Da ideas."                |
 | Laura   | Sí, intuitivo                      | 4                       | Sí, ayuda a enfocar.                  | Aceptable         | "Los gráficos ya dan info, pero los insights lo resumen bien. Lo usaría."           |
 | Andrés  | Sí, sin problema                   | 5                       | Sí, definitivamente.                  | Rápido            | "Ver qué productos preguntan más y las horas pico es oro. Los insights lo potencian." |
 | Sofía   | Sí, muy visible                    | 5                       | Sí, me parece muy práctico.           | Rápido            | "Me gustó mucho, especialmente las sugerencias de qué promocionar."                 |
@@ -151,7 +151,7 @@ Los participantes realizaron las siguientes tareas clave:
 
 | Usuario | Puntuación SUS |
 | :------ | :------------- |
-| Carlos  | 77.5           |
+| Simón  | 77.5           |
 | Laura   | 82.5           |
 | Andrés  | 75             |
 | Sofía   | 85             |
@@ -209,6 +209,8 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 ![image](https://github.com/user-attachments/assets/ebfc05c0-f499-4d42-b0d6-3dd6c3a97b96)
 
 ![image](https://github.com/user-attachments/assets/79637fa3-123c-412e-9205-a9fc56ecd43e)
+
+#### Usuario Simón 
 
 ![image](https://github.com/user-attachments/assets/2af8f813-ed7a-4b40-ae8a-cd188bf22499)
 
