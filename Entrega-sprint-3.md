@@ -365,5 +365,5 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 # Manual de Usuario
 [Link a Manual de usuario](https://github.com/santig005/MercampusP2/wiki/Manual-de-usuario)
 # Despliegue de la aplicación
-[Página de Mercampus](www.mercampus.com)
+[Página de Mercampus](https://www.mercampus.com)
 
