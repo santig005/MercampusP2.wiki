@@ -12,7 +12,7 @@
 
 ## En el azure están todos a detalle, hay dos maneras principales de ver los tests
 ### 1. Estando en boards se selecciona la visualización por issues
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/3454916a-1eba-4331-a68c-5950dc531d16)
 ### 2. Estando dentro de una historia de usuario, los tests aparecen en la sección de Related Work
 ![image](https://github.com/user-attachments/assets/7a8a51ec-b9a7-4e6d-b6a5-1d719aa98dcc)
 
