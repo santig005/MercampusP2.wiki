@@ -334,7 +334,7 @@ Dar a conocer Mercampus entre la comunidad universitaria piloto y atraer tanto a
 Estudiantes emprendedores (vendedores) y consumidores (16–25 años) dentro de la universidad piloto. Para mejor alcance de la estrategia de marketing se segmentará el público en un radio de 2km a la redonde de la universidad piloto.
 
 **Mensaje clave:**  
-“Mercampus: tu mercado dentro del campus, seguro y fácil de usar gracias a IA que cuida tu contenido.”
+“Mercampus: tu mercado dentro del campus. Conecta, crece, transforma.”
 
 ### 6.1 Canales y tácticas
 
