@@ -57,11 +57,103 @@
 | **Responsable ejecución** | Santiago Gomez |
 | **Comentarios**         | Verificar que el PDF respete el template diseñado y que los gráficos sean claros. Considerar el tamaño del archivo PDF generado. |
 
----
-
-¡Listo! Ya están actualizados con los estados y responsables que solicitaste.
 # Pruebas Automáticas de Software
 # Versión final del Plan de Negocios
+
+## 7. Finanzas
+
+### 7.1 Presupuesto pre‑operación
+
+| Rubros                                            | Propio (COP) | Otras fuentes (USD) | Total (USD) |
+|---------------------------------------------------|------------:|--------------------:|------------:|
+| PERSONAL                                          |      20´000.000  |                 0   |      20´000.000  |
+| EQUIPOS                                           |      8´000.000  |                 0   |      8´000.000   |
+| SOFTWARE (hosting, dominios, licencias IA)        |      1´000.000  |                 0   |      1´000.00  |
+| MATERIALES (promos, flyers)                       |        600.000  |                 0   |        600.000  |
+| VIAJES y stands                                   |        1´000.000  |                 0   |        1´000.000  |
+| **TOTAL pre‑operación**                           |             |                      | **30´600.000**  |
+
+### 7.2 Presupuesto de operación
+
+#### Costos fijos mensuales
+
+| Rubro                                              | Valor mensual (COP) |
+|----------------------------------------------------|--------------------:|
+| Hosting AWS, dominio y SSL                         |               300.000   |
+| API de moderación IA (detección de contenido)      |               100.000   |
+| Marketing digital continuo                         |               300.000   |
+| Mantenimiento y actualizaciones                    |                50.000   |
+| **Total costos fijos**                             |             **750.000** |
+
+#### Costos variables por transacción / cliente
+
+| Rubro                                                      | Valor por unidad (COP) |
+|------------------------------------------------------------|-----------------------:|
+| Soporte en eventos especiales                              |                  15.000 |
+
+### 7.3 Proyección primer año de operación
+
+#### Productos/servicios y valor unitario
+
+| Producto/Servicio           | Valor por unidad/cliente (COP) |
+|-----------------------------|-------------------------------:|
+| Suscripción Premium         |                  25.000 / mes     |
+| Espacios publicitarios      |                  50.000 / mes     |
+
+
+#### Proyección mensual (12 meses)
+
+| Mes | Subscrip. activas | Ventas estimadas | Ingresos (COP) | Egresos (COP) | Balance (COP)   |
+|----:|------------------:|-----------------:|--------------:|-------------:|----------------:|
+|   1 |                10 |              100 |      200 000  |    750 000   |      –550 000   |
+|   2 |                25 |              250 |      500 000  |    750 000   |      –250 000   |
+|   3 |                40 |              400 |      900 000  |    750 000   |       150 000   |
+|   4 |                60 |              600 |    1 600 000  |    750 000   |       850 000   |
+|   5 |                80 |              800 |    2 400 000  |    750 000   |     1 650 000   |
+|   6 |               100 |            1 000 |    3 000 000  |    750 000   |     2 250 000   |
+|   7 |               120 |            1 200 |    3 800 000  |    750 000   |     3 050 000   |
+|   8 |               140 |            1 400 |    4 600 000  |    750 000   |     3 850 000   |
+|   9 |               160 |            1 600 |    5 400 000  |    750 000   |     4 650 000   |
+|  10 |               180 |            1 800 |    6 200 000  |    750 000   |     5 450 000   |
+|  11 |               190 |            1 900 |    6 900 000  |    750 000   |     6 150 000   |
+|  12 |               200 |            2 000 |    7 800 000  |    750 000   |     7 050 000   |
+
+- **Ingresos (COP):** calculados como _Subscrip. activas_ × 25 000 COP.  
+- **Egresos (COP):** costos fijos mensuales constantes de 750 000 COP.  
+- **Balance (COP):** Ingresos – Egresos.
+
+## 8. Riesgos y Contingencias
+
+### Análisis de Riesgos  
+- **Baja adopción de la plataforma:** los estudiantes pueden no registrarse o preferir canales existentes (WhatsApp, Facebook).  
+- **Competencia informal:** grupos y tiendas físicas dentro del campus podrían retener a compradores y vendedores.  
+- **Fallas o sesgos en la IA de moderación:** falsos positivos que rechacen contenido válido o falsos negativos que permitan publicaciones inadecuadas.  
+- **Sobrecostos operativos:** los costos fijos (hosting, licencias IA) o variables (soporte en eventos) pueden dispararse frente a lo presupuestado.  
+- **Retrasos en alianzas:** demoras en autorización de stands o acuerdos con organizaciones estudiantiles pueden afectar la visibilidad inicial.
+
+### Estrategias de Contingencia  
+- **Refuerzo de marketing boca-a-oreja:** incentivos a primeros usuarios (referral) y testimonios para aumentar la adopción.  
+- **Plan B de moderación híbrida:** combinar IA con revisión manual de publicaciones críticas durante los primeros meses.  
+- **Ajuste de presupuesto:** reorientar parte de los fondos de pre-operación a marketing si los costos operativos crecen más de un 10 %.  
+- **Alianzas alternativas:** negociar con clubes estudiantiles y profesores para acceso a eventos internos si las organizaciones principales fallan.  
+- **Monitoreo continuo y pivote rápido:** análisis semanal de métricas de uso y ajuste de tácticas en función de resultados reales.
+
+
+## 9. Viabilidad del proyecto
+
+Con los supuestos de crecimiento y costos definidos, Mercampus muestra viabilidad financiera y operativa:
+
+- **Punto de equilibrio operativo:**  
+  - Se alcanza cuando los ingresos mensuales igualan los egresos (750 000 COP) en el mes 3 (balance positivo a partir de entonces).  
+- **Margen de rentabilidad:**  
+  - A partir del mes 4, el margen (Ingresos – Egresos) supera el 100 % de los costos fijos mensuales, generando flujo de caja positivo.  
+- **Sensibilidad a variaciones:**  
+  - Un 20 % menos de suscriptores retrasaría el punto de equilibrio al mes 4, pero aún mantendría rentabilidad en el año 1.  
+- **Factores de éxito adicionales:**  
+  - Alianzas sólidas con colectivos estudiantiles y optimización continua de la IA, que reducen riesgos de moderación.
+
+En conjunto, los indicadores financieros y operativos confirman que, bajo los escenarios planteados, Mercampus es un proyecto viable y escalable dentro del entorno universitario.  
+
 # Resultados Pruebas de Usabilidad
 
 ## Informe de Resultados de Pruebas de Usabilidad – Mercampus (Sprint 3)
@@ -275,35 +367,3 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 # Despliegue de la aplicación
 [Página de Mercampus](www.mercampus.com)
 
-#Plan de negocio
-## 8. Riesgos y Contingencias
-
-### Análisis de Riesgos  
-- **Baja adopción de la plataforma:** los estudiantes pueden no registrarse o preferir canales existentes (WhatsApp, Facebook).  
-- **Competencia informal:** grupos y tiendas físicas dentro del campus podrían retener a compradores y vendedores.  
-- **Fallas o sesgos en la IA de moderación:** falsos positivos que rechacen contenido válido o falsos negativos que permitan publicaciones inadecuadas.  
-- **Sobrecostos operativos:** los costos fijos (hosting, licencias IA) o variables (soporte en eventos) pueden dispararse frente a lo presupuestado.  
-- **Retrasos en alianzas:** demoras en autorización de stands o acuerdos con organizaciones estudiantiles pueden afectar la visibilidad inicial.
-
-### Estrategias de Contingencia  
-- **Refuerzo de marketing boca-a-oreja:** incentivos a primeros usuarios (referral) y testimonios para aumentar la adopción.  
-- **Plan B de moderación híbrida:** combinar IA con revisión manual de publicaciones críticas durante los primeros meses.  
-- **Ajuste de presupuesto:** reorientar parte de los fondos de pre-operación a marketing si los costos operativos crecen más de un 10 %.  
-- **Alianzas alternativas:** negociar con clubes estudiantiles y profesores para acceso a eventos internos si las organizaciones principales fallan.  
-- **Monitoreo continuo y pivote rápido:** análisis semanal de métricas de uso y ajuste de tácticas en función de resultados reales.
-
-
-## 9. Viabilidad del proyecto
-
-Con los supuestos de crecimiento y costos definidos, Mercampus muestra viabilidad financiera y operativa:
-
-- **Punto de equilibrio operativo:**  
-  - Se alcanza cuando los ingresos mensuales igualan los egresos (750 000 COP) en el mes 3 (balance positivo a partir de entonces).  
-- **Margen de rentabilidad:**  
-  - A partir del mes 4, el margen (Ingresos – Egresos) supera el 100 % de los costos fijos mensuales, generando flujo de caja positivo.  
-- **Sensibilidad a variaciones:**  
-  - Un 20 % menos de suscriptores retrasaría el punto de equilibrio al mes 4, pero aún mantendría rentabilidad en el año 1.  
-- **Factores de éxito adicionales:**  
-  - Alianzas sólidas con colectivos estudiantiles y optimización continua de la IA, que reducen riesgos de moderación.
-
-En conjunto, los indicadores financieros y operativos confirman que, bajo los escenarios planteados, Mercampus es un proyecto viable y escalable dentro del entorno universitario.  
