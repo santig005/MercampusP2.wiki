@@ -364,7 +364,7 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 
 ![image](https://github.com/user-attachments/assets/ebfc05c0-f499-4d42-b0d6-3dd6c3a97b96)
 
-#### Usuario González
+#### Usuario Daniel González
 ![image](https://github.com/user-attachments/assets/79637fa3-123c-412e-9205-a9fc56ecd43e)
 
 #### Usuario Simón Mejía
