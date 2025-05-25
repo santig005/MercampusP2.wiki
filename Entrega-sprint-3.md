@@ -9,6 +9,19 @@
 ![image](https://github.com/user-attachments/assets/ad7e463a-7c0b-427d-b498-24743355265d)
 
 # Casos de prueba diseñados y ejecutados para el sprint actual
+
+## En el azure están todos a detalle, hay dos maneras principales de ver los test
+### 1. Estando en boards se selecciona la visualización por issues
+![image](https://github.com/user-attachments/assets/f8ceedaf-f156-46f3-aa4e-c31091da7d52)
+### 2. Estando dentro de una historia de usuario, los tests aparecen en la sección de Related Work
+![image](https://github.com/user-attachments/assets/7a8a51ec-b9a7-4e6d-b6a5-1d719aa98dcc)
+
+Para cada test se encuentra, en su vista principal, los pasos:
+![image](https://github.com/user-attachments/assets/72806081-5922-4cea-8b3a-7e513de05984)
+Y si se da click en summary también hay un resumen de lo que hace el test (objetivo, precondiciones y postcondiciones si existen)
+![image](https://github.com/user-attachments/assets/7ffdf4bc-e0dc-4343-9880-c08886fb3de8)
+
+
 ## Casos de Prueba (Sprint 3)
 
 ### H13 - Generar Insights de Rendimiento de Productos
