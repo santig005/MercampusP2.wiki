@@ -208,6 +208,14 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 
 ![image](https://github.com/user-attachments/assets/ebfc05c0-f499-4d42-b0d6-3dd6c3a97b96)
 
+![image](https://github.com/user-attachments/assets/79637fa3-123c-412e-9205-a9fc56ecd43e)
+
+![image](https://github.com/user-attachments/assets/2af8f813-ed7a-4b40-ae8a-cd188bf22499)
+
+![image](https://github.com/user-attachments/assets/1ed40451-7cd0-4210-8079-d0458270ff64)
+
+
+
 
 # Manual de Usuario
 [Link a Manual de usuario](https://github.com/santig005/MercampusP2/wiki/Manual-de-usuario)
