@@ -204,7 +204,8 @@ En conclusión, Mercampus está bien encaminado para ofrecer una plataforma robu
 
 *   Fotografías tomadas durante las sesiones.
 
-Usuario Camilo 
+#### Usuario Camilo 
+
 ![image](https://github.com/user-attachments/assets/ebfc05c0-f499-4d42-b0d6-3dd6c3a97b96)
 
 
