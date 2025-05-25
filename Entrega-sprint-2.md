@@ -151,6 +151,68 @@ Se realizarán pruebas de usabilidad **presenciales** moderadas con **5 particip
 
 # 5. Casos de Prueba
 
+### H14 - Visualizar Imagen
+
+| **ID caso de prueba**  | **H14** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará la correcta carga y visualización de las imágenes de los productos en la plataforma. |
+| **Pasos y condiciones ejecución** | 1. **Precondición:** Existe un producto "Cheesecake de Oreo Casero" en "Antojos > Postres" con una imagen principal válida (`cheesecake_oreo_principal.jpg`). <br> 2. Un usuario accede a la página de detalles del producto "Cheesecake de Oreo Casero". <br> 3. Observar la sección de la imagen principal del producto. |
+| **Resultado esperado**  | La imagen principal del producto (`cheesecake_oreo_principal.jpg`) debe cargarse completamente y mostrarse de forma clara, nítida y sin distorsiones. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gomez |
+| **Responsable ejecución** | Santiago Gomez |
+| **Comentarios**         | El endpoint GET para las imágenes debe funcionar correctamente. Considerar un placeholder para imágenes no encontradas o corruptas (verificado aparte). |
+
+---
+
+### H09 - Deshabilitar vendedores
+
+| **ID caso de prueba**  | **H09** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará la funcionalidad de deshabilitar un vendedor por parte de un administrador, y la consecuente ocultación de sus productos. |
+| **Pasos y condiciones ejecución** | 1. **Precondición:** El usuario "AdminMercampus" está logueado. Existe el vendedor "VendedorIncumplido01" (activo) con productos publicados (ej. "Empanadas Sospechosas"). <br> 2. El administrador navega al panel de usuarios y selecciona "Deshabilitar Vendedor" para "VendedorIncumplido01". <br> 3. Verificar que el estado del vendedor cambia a "deshabilitado". <br> 4. Como un usuario comprador, intentar buscar o acceder a los productos de "VendedorIncumplido01". |
+| **Resultado esperado**  | El vendedor "VendedorIncumplido01" debe ser marcado como deshabilitado. Sus productos (ej. "Empanadas Sospechosas") ya no deben ser visibles en la plataforma para los compradores. El vendedor deshabilitado debe perder acceso a sus funciones de gestión. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gomez |
+| **Responsable ejecución** | Santiago Gomez |
+| **Comentarios**         | Requiere una columna "status" en la tabla de usuarios y una tarea para ocultar productos masivamente. |
+
+---
+
+### H08 - Generar notificación de texto no adecuado
+
+| **ID caso de prueba**  | **H08** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará que el sistema genere una notificación clara al vendedor cuando intente publicar un producto con texto inapropiado en la descripción. |
+| **Pasos y condiciones ejecución** | 1. **Precondición:** El usuario "VendedorTest02" está logueado y en el formulario de creación/edición de un producto. <br> 2. El vendedor ingresa una descripción que contiene una "palabra_prohibida_definida" (ej. "Estás galletas son la mondá."). <br> 3. El vendedor hace clic en "Subir Producto". |
+| **Resultado esperado**  | La publicación del producto debe ser bloqueada. Se debe mostrar un banner visible en la interfaz del vendedor con un mensaje claro indicando que la descripción contiene contenido no permitido y debe ser revisada. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gomez |
+| **Responsable ejecución** | Santiago Gomez |
+| **Comentarios**         | Se debe haber implementado un banner para feedback. La detección del texto puede ser por IA o lista de palabras. |
+
+---
+
+### H05 - Ver reportes de textos posiblemente inapropiados
+
+| **ID caso de prueba**  | **H05** |
+|------------------------|---------------------------|
+| **Descripción**         | Se probará la capacidad de un moderador para visualizar un listado de textos de productos marcados como inapropiados, incluyendo la razón de la alerta. |
+| **Pasos y condiciones ejecución** | 1. **Precondición:** El usuario "ModeradorMercampus01" está logueado. Existen productos con descripciones marcadas por la IA como "posiblemente inapropiadas" (ej. "Brownies Mágicos" - Razón: "Términos ambiguos"). <br> 2. El moderador navega al "Panel de Moderación" > "Reportes de Texto". <br> 3. Observar el listado/tabla de reportes. |
+| **Resultado esperado**  | El panel de moderación debe mostrar un listado de las publicaciones marcadas como sospechosas. Cada entrada debe incluir detalles del producto, el vendedor, un fragmento del texto y la razón específica de la alerta proporcionada por el sistema de IA. |
+| **Estado caso de prueba** | Ejecutado |
+| **Resultado obtenido**  | Exitoso |
+| **Errores asociados**   | N/A |
+| **Responsable diseño**  | Santiago Gomez |
+| **Responsable ejecución** | Santiago Gomez |
+| **Comentarios**         | La vista tabular debe incluir paginación si el número de reportes es alto (verificado aparte o como mejora). El mensaje para "no hay reportes" también debe funcionar. |
+
 ### H21 NF - La plataforma debe de ser intuitiva
 
 | **ID caso de prueba**  | **H21** |
