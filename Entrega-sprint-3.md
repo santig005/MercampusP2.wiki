@@ -9,7 +9,7 @@
 ![image](https://github.com/user-attachments/assets/ad7e463a-7c0b-427d-b498-24743355265d)
 
 # Casos de prueba diseñados y ejecutados para el sprint actual
-##Casos de Prueba (Sprint 3)
+## Casos de Prueba (Sprint 3)
 
 ### H13 - Generar Insights de Rendimiento de Productos
 
