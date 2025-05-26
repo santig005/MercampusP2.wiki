@@ -71,6 +71,29 @@ Y si se da click en summary también hay un resumen de lo que hace el test (obje
 | **Comentarios**         | Verificar que el PDF respete el template diseñado y que los gráficos sean claros. Considerar el tamaño del archivo PDF generado. |
 
 # Pruebas Automáticas de Software
+### Prueba #1 - H12 - Visualizar Insights  
+- **Prueba:** Se verificó que los gráficos en el panel de vendedor muestren datos en tiempo real y permitan el filtrado por rangos de fechas y categorías de productos.  
+- **Input probado:**  
+  - ✅ Visualización de gráficos con datos de clics y productos más visitados en tiempo real.  
+  - ✅ Filtrado de datos por rangos de fechas (últimos 7 días) y categorías de productos.  
+  - ❌ Filtrado con un rango de fechas vacío o mal formateado.  
+- **Error encontrado:** Ningún error, los gráficos se actualizan correctamente y los filtros funcionan adecuadamente.  
+- **Corrección:** Ninguna, la prueba fue exitosa.
+---
+![image](https://github.com/user-attachments/assets/1b76a392-9160-4aba-bcdf-06ade308b783)
+---
+### Prueba #3 - H13 - Generar Insights  
+- **Prueba:** Se verificó que el sistema analice los datos de visitas y popularidad de los productos, y utilice IA para generar un análisis descriptivo.  
+- **Input probado:**  
+  - ✅ Identificación y listado de los 3 productos más contactados (basado en clics) en un periodo de 30 días.  
+  - ✅ Presentación de datos brutos como el número de contactos por hora y día.  
+  - ✅ Generación de análisis de IA sobre patrones de comportamiento, días más efectivos y recomendaciones.  
+  - ❌ Intento de generar insights sin datos suficientes o incorrectos.  
+- **Error encontrado:** Ningún error, el análisis de IA generó resultados correctos.  
+- **Corrección:** Ninguna, la prueba fue exitosa. 
+---
+![image](https://github.com/user-attachments/assets/01d45b39-a682-428c-875f-eba3aa4085d4)
+
 # Versión final del Plan de Negocios
 
 ## 7. Finanzas
