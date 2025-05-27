@@ -10,6 +10,7 @@
 
 # Casos de prueba diseñados y ejecutados para el sprint actual
 
+El backlog, lo hicimos en azure, lo puede visitar aquí: [Link a backlog](https://dev.azure.com/sjgomeza/Mercampus/_boards/board/t/Mercampus%20Team/Epics)
 ## En el azure están todos a detalle, hay dos maneras principales de ver los tests
 ### 1. Estando en boards se selecciona la visualización por issues
 ![image](https://github.com/user-attachments/assets/3454916a-1eba-4331-a68c-5950dc531d16)
