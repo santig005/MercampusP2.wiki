@@ -1,3 +1,8 @@
 Objetivos medibles
 
-5 vendedores nuevos por semana
+Jobs to be done
+
+Competencia y posicionamiento
+
+- Mapa 2x2 con ejes que importen a tu cliente (p. ej. velocidad de implementación <-> personalización). 
+- Strategy Canvas (curva de valor): 4-7 variables 
