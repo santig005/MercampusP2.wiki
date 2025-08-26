@@ -11,6 +11,12 @@ Competencia y posicionamiento
 
 ## Prepara tu radar
 
+##### Define categoría y cliente objetivo: sector, tamaño, país, caso de uso
+Ecommerce. Mediano, mayormente universidades, Colombia, alguien quiere comprar algo estando en la universidad y no sabe quién lo oferta
+
+#### Lista sinonimos y alternativas de como el cliente "resuelve hoy":
+Whatsapp, Grupos de Facebook
+
 ## Busqueda directa
 
 ### Motores de busqueda
