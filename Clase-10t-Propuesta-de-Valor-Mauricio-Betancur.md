@@ -22,3 +22,26 @@ Whatsapp, Grupos de Facebook
 ### Motores de busqueda
 
 ### Directorios por tipo de negocio
+
+
+Distribución del capital:
+
+💻 Desarrollo y optimización de la aplicación – 40%
+(mejoras tecnológicas, escalabilidad, UX/UI, seguridad de la plataforma)
+
+📣 Marketing y adquisición de usuarios – 30%
+(estrategia digital, campañas en universidades, alianzas con comercios)
+
+👥 Equipo y talento humano – 20%
+(desarrollo, soporte al cliente, ventas, gestión operativa)
+
+📊 Operación y escalabilidad – 10%
+(infraestructura, gastos administrativos, expansión regional)
+
+Con esta inversión proyectamos:
+
++80 vendedores activos en el piloto Medellín
+
++600 transacciones mensuales en los primeros 6 meses
+
+Expansión a 6 universidades y 2 países en el primer año
